@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-16T20:54:46.170Z",
+    "sha256": "b4e8728942b31d8fda9a1e721cebd792124583e77e67a6c55e9fc4450bc7d095",
+    "sizeBytes": 3286,
+    "usersCount": 3,
+    "jobsCount": 1,
+    "sharesCount": 1,
+    "googleDriveSynced": false
+  },
+  {
     "timestamp": "2026-12-16T05:44:51.509Z",
     "sha256": "fa0a2f0560b800d46bdbe1d26eb20b3f24b1429dd1db05654e39fc9d0553101b",
     "sizeBytes": 3286,
