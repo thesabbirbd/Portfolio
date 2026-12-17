@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-17T17:48:39.446Z",
+    "sha256": "96590767835a60aaeda7ce57a0e74490facdd387648a6557d07f0bc53d43d3ad",
+    "sizeBytes": 3286,
+    "usersCount": 3,
+    "jobsCount": 1,
+    "sharesCount": 1,
+    "googleDriveSynced": false
+  },
+  {
     "timestamp": "2026-12-17T05:16:04.508Z",
     "sha256": "89477c8fcd5750a7e6dac5802c99900b423a9dc4c7581d043d31f979c1aacd73",
     "sizeBytes": 3286,
@@ -434,15 +443,6 @@
   {
     "timestamp": "2026-11-16T21:49:03.099Z",
     "sha256": "5c0b6825ef32dc91e331c9ba0986a35c2ccdf6dd1cdb5ab9c40d91816f9e8a55",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-16T07:08:51.004Z",
-    "sha256": "543bf11f7e7b87a0d237d2274798c64e6b0d8fb3e3ef21c966c20f5d90d11518",
     "sizeBytes": 3286,
     "usersCount": 3,
     "jobsCount": 1,
