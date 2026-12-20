@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-50945257",
+    "slug": "we-still-need-to-memorise",
+    "title": "We Still Need to Memorise",
+    "source": "HackerNews",
+    "sourceUrl": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "category": "DevOps & Containers",
+    "summary": "We Still Need to Memorise: High-signal engineering release & technical discussion (147 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "we still need to memorise",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 147,
+    "publishedAt": "2026-12-18T00:31:00.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 147).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-50975293",
+    "slug": "40c3-schedule-calendar",
+    "title": "40C3 – Schedule Calendar",
+    "source": "HackerNews",
+    "sourceUrl": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "category": "DevOps & Containers",
+    "summary": "40C3 – Schedule Calendar: High-signal engineering release & technical discussion (85 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "40c3 schedule calendar",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 85,
+    "publishedAt": "2026-12-20T10:20:00.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 85).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-50976255",
     "slug": "block-anthropic-traffic-from-your-websites",
     "title": "Block Anthropic traffic from your websites",
