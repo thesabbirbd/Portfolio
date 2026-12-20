@@ -9,6 +9,7 @@ import { articleJsonLd, breadcrumbJsonLd } from '@/lib/seo';
 import { JsonLd } from '@/components/system/JsonLd';
 import { ProjectInteractiveSandbox } from '@/components/projects/ProjectInteractiveSandbox';
 import { PROJECT_SANDBOXES } from '@/data/project-sandboxes';
+import { DevOpsFlagshipShowcase } from '@/components/showcase/DevOpsFlagshipShowcase';
 
 function StatusBadge({ status }: { status: string }) {
   const colors: Record<string, string> = {
@@ -134,6 +135,10 @@ export function ProjectLayout({ item }: { item: ContentItem }) {
         {/* ARCHITECTURE (if defined) */}
         {meta.architecture && meta.architecture.nodes && (
           <ArchitectureGraph nodes={meta.architecture.nodes} edges={meta.architecture.edges || []} />
+        )}
+
+        {meta.slug === 'production-devops-blueprint' && (
+          <DevOpsFlagshipShowcase variant="full" className="my-10" />
         )}
 
         {/* MDX CONTENT */}

@@ -1,0 +1,82 @@
+---
+title: "Production DevOps Blueprint (v1.0.0)"
+slug: "production-devops-blueprint"
+description: "End-to-End Cloud-Native Delivery, DevSecOps & Observability-as-Code Platform — FastAPI 132 MB Alpine container, Trivy + Cosign supply chain, zero-SSH AWS OIDC + SSM deploy, Terraform (validated via LocalStack), Kubernetes Helm v3, Ansible, and 7-service Prometheus + Loki + Grafana monitoring."
+date: "2026-12-20"
+type: "projects"
+category: "Cloud & DevOps"
+tags: ["DevOps", "Kubernetes", "Terraform", "DevSecOps", "Prometheus", "Grafana", "Docker", "AWS"]
+status: "published"
+featured: true
+author: "Md Sabbirul Islam Khan"
+brand: "THE SABBiR"
+projectStatus: "active"
+projectRole: "Solo Cloud & DevOps Architect"
+technologies: ["FastAPI", "Docker", "GitHub Actions", "Trivy", "Sigstore Cosign", "Terraform", "AWS OIDC/SSM", "LocalStack", "Kubernetes", "Helm v3", "Ansible", "Prometheus", "Grafana", "Loki", "Alertmanager v0.27.0", "Bash"]
+githubUrl: "https://github.com/thesabbirbd/production-devops-blueprint"
+dateStarted: "2026-12-10"
+architecture:
+  nodes:
+    - FastAPI + Hardened Alpine (132 MB)
+    - Security-Gated CI (Trivy + Lint + 87% Test)
+    - Signed Supply Chain (GHCR + SBOM + Cosign)
+    - IaC & Orchestration (Terraform + AWS OIDC/SSM + Helm v3 + Ansible)
+    - Observability-as-Code (Prometheus + Loki + Alloy + cAdvisor + Grafana)
+  edges:
+    - FastAPI + Hardened Alpine (132 MB) -> Security-Gated CI (Trivy + Lint + 87% Test)
+    - Security-Gated CI (Trivy + Lint + 87% Test) -> Signed Supply Chain (GHCR + SBOM + Cosign)
+    - Signed Supply Chain (GHCR + SBOM + Cosign) -> IaC & Orchestration (Terraform + AWS OIDC/SSM + Helm v3 + Ansible)
+    - IaC & Orchestration (Terraform + AWS OIDC/SSM + Helm v3 + Ansible) -> Observability-as-Code (Prometheus + Loki + Alloy + cAdvisor + Grafana)
+changelog:
+  - date: "2026-12-15"
+    title: "PR #1 — Core CI/CD, Hardened Image & CVE Patch"
+    summary: "Resolved 3 CRITICAL OS CVEs (libcrypto3, libssl3, sqlite-libs) via pinned Alpine 3.21 + apk upgrade; achieved 87% Pytest coverage and zero-warning Ruff/Hadolint/ShellCheck gates."
+  - date: "2026-12-18"
+    title: "PR #2 — 5 Production Bonuses & Helm/Cosign/Ansible"
+    summary: "Added Kubernetes (kind) zero-downtime rolling updates + HPA (2–5), Helm v3 charts, parameterized Terraform S3 native lockfile (validated via LocalStack), keyless OIDC Cosign signing, and Ansible hardening."
+  - date: "2026-12-20"
+    title: "v1.0.0 — Verified Live Telemetry Release"
+    summary: "Tagged v1.0.0 with green GitHub Actions run #50645347757 and verified Grafana + Loki + cAdvisor v0.52.1 + Node Exporter dashboards."
+---
+
+## Overview
+
+**Production DevOps Blueprint (`v1.0.0`)** is a complete cloud-native delivery, DevSecOps, and Observability-as-Code reference platform built by **Md Sabbirul Islam Khan** ([GitHub Repository](https://github.com/thesabbirbd/production-devops-blueprint) · [Release v1.0.0](https://github.com/thesabbirbd/production-devops-blueprint/releases/tag/v1.0.0) · [Live Green CI Run](https://github.com/thesabbirbd/production-devops-blueprint/actions/runs/50645347757)).
+
+Rather than stopping at a basic "Dockerize an app" demo, every layer—from Python microservice health draining to zero-SSH AWS OIDC deployment, Kubernetes rolling updates, and `cgroup v2` container observability—was built, scanned, broken, debugged, and proven with reproducible artifacts.
+
+---
+
+## Verified Delivery Metrics
+
+| Pillar | Verified Outcome |
+| :--- | :--- |
+| **Application & Tests** | FastAPI (`/`, `/health`, `/metrics`), JSON stdout logs, `SIGTERM` `503` drain, **87% Pytest coverage** (6/6 passed), 0 warnings in Ruff, Hadolint, and ShellCheck |
+| **Container Hardening** | **132 MB** multi-stage Alpine image, non-root `UID 10001`, read-only rootfs, `cap_drop: ALL`, **0 CRITICAL CVEs** verified by Trivy |
+| **Supply Chain Security** | Multi-arch (`linux/amd64` + `linux/arm64`) pushed to GHCR (`sha-xxx` & `v1.0.0`), **CycloneDX SBOM**, keyless **Sigstore Cosign** OIDC signature |
+| **Zero-Trust AWS & IaC** | Parameterized Terraform (`staging`/`prod` `.tfvars`, S3 native lockfile, 7 resources **validated via LocalStack**), IMDSv2, least-privilege IAM, GitHub **OIDC -> AWS SSM** deploy + `/health` auto-rollback (zero static keys, no SSH `:22`) |
+| **Kubernetes & Ansible** | `kind` manifests + **Helm v3** multi-env chart (`maxUnavailable: 0`, HPA `2–5`, `kubectl rollout undo`) + Ansible server hardening playbook |
+| **Observability-as-Code** | 7-service stack (Prometheus `15d`, Loki `7d`, Grafana Alloy, Node Exporter, cAdvisor `v0.52.1`, Alertmanager `v0.27.0`, Grafana `:3000` only exposed), 3 JSON dashboards, 4 alert rules + 5m `systemd` Bash health monitor |
+
+---
+
+## Real Engineering Challenges Solved
+
+### 1. Patched 3 Real CRITICAL OS CVEs in PR #1
+Trivy blocked [PR #1](https://github.com/thesabbirbd/production-devops-blueprint/pull/1) after discovering CRITICAL vulnerabilities in `libcrypto3`, `libssl3`, and `sqlite-libs`. Instead of mutating tags with `:latest`, the Dockerfile was pinned to `python:3.12.8-alpine3.21` and updated deterministically with `apk upgrade --no-cache`, dropping CRITICAL findings to `0`.
+
+### 2. Fixed Grafana Alloy River Crash-Loop
+Grafana Alloy entered a crash-loop due to a River selector syntax mismatch while scraping container stdout streams. Correcting the River pipeline config restored end-to-end structured JSON log correlation in Loki alongside HTTP 500 latency panels.
+
+### 3. Resolved Ubuntu `cgroup v2` + `containerd` Blank cAdvisor Metrics
+On modern Ubuntu hosts running unified `cgroup v2`, older cAdvisor builds returned empty container resource series. Upgrading to `cadvisor:v0.52.1` with `cgroup: host` and mounting `/run/containerd/containerd.sock` restored full container CPU and memory telemetry.
+
+---
+
+## Verified Artifacts & Links
+
+- **Source Repository:** [github.com/thesabbirbd/production-devops-blueprint](https://github.com/thesabbirbd/production-devops-blueprint)
+- **Release Tag (`v1.0.0`):** [releases/tag/v1.0.0](https://github.com/thesabbirbd/production-devops-blueprint/releases/tag/v1.0.0)
+- **PR #1 (Core CI/CD + CVE Patch — Merged):** [pull/1](https://github.com/thesabbirbd/production-devops-blueprint/pull/1)
+- **PR #2 (5 Production Bonuses + Helm/Cosign/Ansible — Merged):** [pull/2](https://github.com/thesabbirbd/production-devops-blueprint/pull/2)
+- **Live Green CI/CD Run:** [actions/runs/50645347757](https://github.com/thesabbirbd/production-devops-blueprint/actions/runs/50645347757)

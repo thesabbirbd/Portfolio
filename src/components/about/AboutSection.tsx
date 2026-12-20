@@ -91,7 +91,7 @@ export function AboutSection({ variant = "full" }: { variant?: "full" | "overvie
           <IdentityFacts className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4" />
           <MoreLinks>
             <MoreLink href="/about">Read the full story</MoreLink>
-            <MoreLink href="/resume">View résumé</MoreLink>
+            <MoreLink href="/resume">View Resume</MoreLink>
             <MoreLink href="/cv/Md-Sabbirul-Islam-Khan-CV-2026.pdf">Download CV (PDF)</MoreLink>
           </MoreLinks>
         </SectionReveal>

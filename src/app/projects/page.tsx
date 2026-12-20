@@ -4,6 +4,7 @@ import { PageHeader } from "@/components/system/PageHeader";
 import { Accent } from "@/components/system/SectionHeader";
 import { pageMetadata } from "@/lib/seo";
 import { TelemetryStrip } from "@/components/telemetry/TelemetryStrip";
+import { DevOpsFlagshipShowcase } from "@/components/showcase/DevOpsFlagshipShowcase";
 
 export const metadata = pageMetadata({
   title: "Projects | THE SABBiR",
@@ -24,6 +25,9 @@ export default function ProjectsPage() {
       />
       <div className="max-w-5xl mx-auto w-full px-4 sm:px-6 mb-8">
         <TelemetryStrip />
+      </div>
+      <div className="max-w-5xl mx-auto w-full px-4 sm:px-6 mb-10">
+        <DevOpsFlagshipShowcase variant="full" />
       </div>
       <div className="max-w-5xl mx-auto w-full px-4 sm:px-6 mb-12">
         <h2 className="sr-only">All projects</h2>

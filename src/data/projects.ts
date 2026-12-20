@@ -23,6 +23,42 @@ export interface ProjectItem {
 
 export const PROJECTS_DATA: ProjectItem[] = [
   {
+    id: "production-devops-blueprint",
+    slug: "production-devops-blueprint",
+    title: "Production DevOps Blueprint",
+    category: "Featured",
+    featured: true,
+    shortDescription: "End-to-End Cloud-Native Delivery, DevSecOps & Observability-as-Code Platform (v1.0.0) — 132 MB Alpine FastAPI, Trivy + Cosign supply chain, zero-SSH AWS OIDC/SSM, Terraform, Helm v3, and 7-service Grafana + Loki stack.",
+    longDescription:
+      "Production DevOps Blueprint delivers a hardened FastAPI microservice (87% Pytest coverage, SIGTERM 503 drain) inside a 132 MB non-root Alpine image with 0 CRITICAL CVEs, multi-arch GHCR builds with CycloneDX SBOM and keyless Sigstore Cosign signing, zero-SSH AWS OIDC -> SSM deployment with /health auto-rollback, parameterized Terraform (validated via LocalStack), Kubernetes (kind) + Helm v3 HPA rollouts, Ansible hardening, and a 7-component Prometheus + Loki + Alloy + cAdvisor + Alertmanager observability stack.",
+    technologies: ["Docker", "GitHub Actions", "Trivy", "Sigstore Cosign", "Terraform", "AWS OIDC/SSM", "Kubernetes", "Helm v3", "Ansible", "Prometheus", "Grafana", "Loki"],
+    architecture: "FastAPI Hardened Alpine -> Security CI (Trivy/Lint) -> GHCR + Cosign -> AWS OIDC/SSM & K8s Helm v3 -> 7-Service Grafana/Loki",
+    highlights: [
+      "87% Pytest coverage · 0 warnings in Ruff, Hadolint & ShellCheck · 0 CRITICAL CVEs in 132 MB UID 10001 read-only Alpine image",
+      "Multi-arch (amd64/arm64) GHCR + CycloneDX SBOM + keyless OIDC Sigstore Cosign image signing",
+      "Zero-SSH AWS OIDC -> SSM deploy with /health auto-rollback, parameterized Terraform S3 lockfile (validated via LocalStack), K8s Helm v3 (maxUnavailable: 0, HPA 2–5) & Ansible",
+      "7-service Observability-as-Code stack (Prometheus, Loki, Alloy, Node Exporter, cAdvisor v0.52.1, Alertmanager v0.27.0, Grafana :3000) + 5m systemd health monitor",
+    ],
+    status: "v1.0.0 Released",
+    year: "2026",
+    githubUrl: "https://github.com/thesabbirbd/production-devops-blueprint",
+    liveUrl: "https://github.com/thesabbirbd/production-devops-blueprint/releases/tag/v1.0.0",
+    caseStudyUrl: "/projects/production-devops-blueprint",
+    gradient: "from-orange-500/25 via-emerald-500/15 to-slate-900/30",
+    stats: [
+      { label: "Coverage & Lint", value: "87% · 0 Warn" },
+      { label: "Image & Security", value: "132 MB · 0 CRIT" },
+      { label: "Deploy Auth", value: "AWS OIDC/SSM" },
+      { label: "Observability", value: "7-Service Stack" },
+    ],
+    heroImage: "/images/devops/app-overview.png",
+    gallery: [
+      "/images/devops/app-overview.png",
+      "/images/devops/cadvisor-metrics.png",
+      "/images/devops/host-metrics.jpg",
+    ],
+  },
+  {
     id: "omnidesk-bd",
     slug: "omnidesk",
     title: "Omnidesk BD",

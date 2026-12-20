@@ -59,9 +59,13 @@ describe("brand and name rules", () => {
 
   it("never uses the short/incorrect variants in visible strings", () => {
     // "Sabbir"/"SABBIR" as a standalone word; URLs, paths, ids and storage keys are excluded.
+    // Third-party reference full name "Sabbir Ahmed Shawon" is explicitly permitted.
     const bad = /(?<![\w./@:-])(Sabbir|SABBIR)(?![\w./-])/;
     const offenders = files.flatMap((f) =>
-      read(f).split("\n").map((line, i) => [f, i + 1, line] as const).filter(([, , line]) => bad.test(line))
+      read(f)
+        .split("\n")
+        .map((line, i) => [f, i + 1, line] as const)
+        .filter(([, , line]) => bad.test(line.replace(/Sabbir Ahmed Shawon/g, "")))
     ).map(([f, n]) => `${path.relative(ROOT, f)}:${n}`);
     expect(offenders).toEqual([]);
   });

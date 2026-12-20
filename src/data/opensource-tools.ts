@@ -30,6 +30,22 @@ export interface OpenSourceToolItem {
 export const OPENSOURCE_TOOLS: OpenSourceToolItem[] = [
   // Tier A: Built by THE SABBiR
   {
+    id: "production-devops-blueprint",
+    name: "Production DevOps Blueprint (v1.0.0)",
+    tier: "built-by-sabbir",
+    category: "DevOps & Containers",
+    description: "End-to-End Cloud-Native Delivery, DevSecOps & Observability-as-Code Platform: 132 MB hardened Alpine FastAPI, Trivy + Cosign supply chain, zero-SSH AWS OIDC/SSM, Terraform (LocalStack), Helm v3, Ansible, and 7-service Grafana + Loki stack.",
+    installCommand: "git clone https://github.com/thesabbirbd/production-devops-blueprint.git && cd production-devops-blueprint && docker compose up -d",
+    githubUrl: "https://github.com/thesabbirbd/production-devops-blueprint",
+    tutorialUrl: "/projects/production-devops-blueprint",
+    license: "MIT",
+    stars: 32,
+    coverImage: "/images/devops/app-overview.png",
+    popularityScore: 100,
+    addedAt: "2026-12-20",
+    isNew: true,
+  },
+  {
     id: "omnidesk-bd",
     name: "Omnidesk BD",
     tier: "built-by-sabbir",

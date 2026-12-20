@@ -6,6 +6,7 @@ import { OmnideskSection } from "@/components/omnidesk/OmnideskSection";
 import { EngineeringLabSection } from "@/components/lab/EngineeringLabSection";
 import { LatestThinking } from "@/components/content/LatestThinking";
 import { JourneyPreview } from "@/components/home/JourneyPreview";
+import { DevOpsFlagshipShowcase } from "@/components/showcase/DevOpsFlagshipShowcase";
 import { BeyondChapters } from "@/components/home/BeyondChapters";
 import { ContactCTA } from "@/components/home/ContactCTA";
 import { ChapterRail } from "@/components/home/ChapterRail";
@@ -47,6 +48,7 @@ export default function Home() {
       <AboutSection variant="overview" />
 
       <ProjectsSection>
+        <DevOpsFlagshipShowcase variant="compact" className="mb-8" />
         <OmnideskSection embedded />
       </ProjectsSection>
 

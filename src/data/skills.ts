@@ -45,18 +45,28 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     id: "devops",
-    title: "DevOps & Systems",
+    title: "CI/CD, Containers & DevSecOps",
     icon: "Container",
-    tagline: "Containers, Linux environments and reproducible setups",
+    tagline: "Multi-stage containers, supply-chain security and Kubernetes",
     color: "cyan",
     skills: [
-      { name: "Docker", context: "Containerizing services, multi-stage builds, and Compose", level: "Active Focus" },
-      { name: "Linux", context: "System administration, POSIX environments, and CLI workflows", level: "Hands-on" },
-      { name: "Ubuntu", context: "Daily driver, server configuration, and environment tuning", level: "Hands-on" },
-      { name: "GNU Bash", context: "Automating repetitive tasks, backups, and pipeline hooks", level: "Hands-on" },
-      { name: "Nginx", context: "Reverse proxy on a local Ubuntu server", level: "Hands-on" },
-      { name: "systemd", context: "Running and managing services on Linux", level: "Hands-on" },
-      { name: "CI/CD Foundations", context: "Automated test integration and deployment workflows", level: "Foundational" },
+      { name: "Docker & Multi-Stage Builds", context: "132 MB non-root Alpine containers, read-only rootfs, cap_drop: ALL & Compose", level: "Active Focus" },
+      { name: "Kubernetes & Helm v3", context: "kind rolling updates (maxUnavailable: 0), CPU HPA (2–5), RBAC & multi-env charts", level: "Active Focus" },
+      { name: "GitHub Actions & Trivy", context: "Security-gated CI pipelines (Ruff, Pytest, Hadolint, ShellCheck, CVE scanning)", level: "Active Focus" },
+      { name: "Sigstore Cosign & SBOM", context: "Multi-arch (amd64/arm64) GHCR builds, CycloneDX SBOM & keyless OIDC signing", level: "Hands-on" },
+      { name: "Linux & Bash Scripting", context: "Ubuntu administration, set -euo pipefail health daemons, systemd timers & Nginx", level: "Hands-on" },
+    ],
+  },
+  {
+    id: "observability",
+    title: "Observability & SRE",
+    icon: "Activity",
+    tagline: "Metrics, structured logs, provisioning and incident response",
+    color: "emerald",
+    skills: [
+      { name: "Prometheus & Alertmanager", context: "PromQL queries, 15-day retention & 4 automated alert rules (v0.27.0)", level: "Active Focus" },
+      { name: "Grafana & Loki", context: "Provisioning-as-Code JSON dashboards, LogQL & Grafana Alloy log streaming", level: "Active Focus" },
+      { name: "Node Exporter & cAdvisor", context: "Host telemetry and cadvisor:v0.52.1 Ubuntu cgroup v2 container metrics", level: "Hands-on" },
     ],
   },
   {
@@ -94,14 +104,14 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     id: "cloud",
-    title: "Cloud Infrastructure",
+    title: "Cloud Infrastructure & IaC",
     icon: "Cloud",
-    tagline: "VPS administration and cloud fundamentals",
+    tagline: "AWS zero-SSH deployments, Terraform state & Ansible hardening",
     color: "blue",
     skills: [
-      { name: "Cloud Engineering V1", context: "Muktopaath Certified foundational cloud architecture", level: "Hands-on" },
-      { name: "AWS Exploration", context: "EC2 instances, S3 storage, and foundational cloud security", level: "Foundational" },
-      { name: "VPS Administration", context: "Provisioning remote Linux servers, SSH keys and reverse proxies", level: "Hands-on" },
+      { name: "AWS (EC2, IAM, OIDC, SSM, S3)", context: "Zero-SSH GitHub OIDC -> SSM deployments, IMDSv2 & CloudWatch Logs", level: "Active Focus" },
+      { name: "Terraform & LocalStack", context: "Parameterized staging/prod .tfvars & S3 native lockfile (validated via LocalStack)", level: "Active Focus" },
+      { name: "Ansible & VPS Admin", context: "Server hardening playbooks, UFW/SSH config & Ubuntu reverse proxies", level: "Hands-on" },
     ],
   },
   {
@@ -131,5 +141,39 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: "Solar Setups", context: "Off-grid DC charging and solar storage systems", level: "Hands-on" },
       { name: "Transistor Amplifiers", context: "Assembling discrete multi-transistor audio amplifier circuits", level: "Hands-on" },
     ],
+  },
+];
+
+export interface AtsSkillGroup {
+  id: string;
+  label: string;
+  items: string;
+}
+
+export const DEVOPS_ATS_SKILL_GROUPS: AtsSkillGroup[] = [
+  {
+    id: "cloud-iac",
+    label: "Cloud & Infrastructure as Code",
+    items: "AWS (EC2, VPC, IAM, OIDC, Systems Manager/SSM, CloudWatch Logs, S3), Terraform (Remote State & Native Locking), LocalStack, Ansible (Server Hardening & Automation)",
+  },
+  {
+    id: "containers-k8s",
+    label: "Containers & Orchestration",
+    items: "Docker (Multi-Stage Builds, Non-Root, Read-Only RootFS), Docker Compose, Kubernetes (kind, Rolling Updates, Probes, HPA, RBAC/SecurityContext), Helm v3 (Multi-Environment Charts)",
+  },
+  {
+    id: "cicd-devsecops",
+    label: "CI/CD & DevSecOps",
+    items: "GitHub Actions, Multi-Arch Builds (linux/amd64, linux/arm64), GHCR, Trivy (CVE Scanning), Hadolint, ShellCheck, CycloneDX SBOM, Sigstore Cosign (Keyless OIDC Signing)",
+  },
+  {
+    id: "observability-sre",
+    label: "Observability & SRE",
+    items: "Prometheus (PromQL, Alerting Rules), Alertmanager, Grafana (Provisioning as Code, JSON Dashboards), Loki (LogQL, Low-Cardinality Indexing), Grafana Alloy, Node Exporter, cAdvisor",
+  },
+  {
+    id: "backend-linux",
+    label: "Backend, Scripting & Linux",
+    items: "Python (FastAPI, Pytest, Ruff), Bash Scripting (set -euo pipefail, Log Rotation, Webhooks), Ubuntu Linux, systemd Services/Timers, Cron, Networking & Troubleshooting",
   },
 ];

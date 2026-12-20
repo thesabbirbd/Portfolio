@@ -1,11 +1,11 @@
 import React from "react";
-import { Server, Container, Network, Brain, Cloud, Video, Cpu, Wrench } from "lucide-react";
+import { Activity, Server, Container, Network, Brain, Cloud, Video, Cpu, Wrench } from "lucide-react";
 import { SKILL_CATEGORIES, type SkillItem } from "@/data/skills";
 import { SectionHeader, Accent } from "@/components/system/SectionHeader";
 import { Card, RoleIcon } from "@/components/system/Card";
 import { cn } from "@/lib/utils";
 
-const ICONS: Record<string, React.ComponentType<{ className?: string }>> = { Server, Container, Network, Brain, Cloud, Video, Cpu, Wrench };
+const ICONS: Record<string, React.ComponentType<{ className?: string }>> = { Activity, Server, Container, Network, Brain, Cloud, Video, Cpu, Wrench };
 const ROLES = { blue: "brand", cyan: "signal", emerald: "ok", purple: "accent" } as const;
 
 const LEVELS: { level: NonNullable<SkillItem["level"]>; dot: string; hint: string }[] = [

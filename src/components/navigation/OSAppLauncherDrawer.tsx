@@ -495,13 +495,13 @@ export function OSAppLauncherDrawer() {
       <button
         type="button"
         onClick={handleOpen}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-line bg-surface hover:bg-muted text-ink text-xs font-bold transition-all shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        className="inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-line bg-surface hover:bg-muted text-ink text-[11px] sm:text-xs font-bold transition-all shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0"
         title="Open Categorized OS App Drawer (Ctrl/⌘ + M)"
         aria-label="Open All OS Apps Drawer"
       >
-        <Grid className="w-3.5 h-3.5 text-primary" />
+        <Grid className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-primary" />
         <span className="hidden sm:inline">All Apps</span>
-        <span className="text-[10px] font-mono px-1.5 py-0.2 rounded-full bg-primary/10 text-primary border border-primary/20 leading-none">
+        <span className="text-[9px] sm:text-[10px] font-mono px-1 sm:px-1.5 py-0.2 rounded-full bg-primary/10 text-primary border border-primary/20 leading-none">
           64
         </span>
       </button>

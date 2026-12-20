@@ -64,7 +64,7 @@ export function OmnideskSection({ embedded = false }: { embedded?: boolean }) {
   const Title = embedded ? "h3" : "h2";
   const [activeScreenIndex, setActiveScreenIndex] = useState(0);
   const [showArchModal, setShowArchModal] = useState(false);
-  const omnidesk = PROJECTS_DATA[0];
+  const omnidesk = PROJECTS_DATA.find((p) => p.id === "omnidesk-bd") ?? PROJECTS_DATA[0];
 
   return (
     <section
@@ -252,13 +252,13 @@ export function OmnideskSection({ embedded = false }: { embedded?: boolean }) {
 
           {/* Actual Screen Image */}
           <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden mt-3 bg-slate-950">
-            {/* Optimised (WebP at the rendered width): the source PNGs are ~500 KB each. */}
             <Image
               src={SCREENS[activeScreenIndex].src}
               alt={SCREENS[activeScreenIndex].title}
               fill
+              unoptimized
               sizes="(min-width: 1280px) 1174px, 92vw"
-              className="object-cover object-top group-hover:scale-[1.015] transition-transform duration-700"
+              className="object-contain bg-slate-950 group-hover:scale-[1.01] transition-transform duration-700"
             />
           </div>
 

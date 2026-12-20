@@ -115,7 +115,7 @@ export function MorphingNav() {
             the nav re-rendered during scroll. */}
         <nav
           aria-label="Primary"
-          className="relative pointer-events-auto w-full max-w-4xl flex items-center justify-between px-3 py-2 rounded-full"
+          className="relative pointer-events-auto w-fit max-w-[calc(100vw-2rem)] mx-auto flex items-center justify-center gap-2 lg:gap-3 px-3 py-2 rounded-full"
         >
           <span
             aria-hidden="true"
@@ -144,7 +144,7 @@ export function MorphingNav() {
                   onClick={() => sound.navigate()}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "relative px-3.5 py-2 rounded-full text-sm font-medium transition-colors hover:bg-black/5 dark:hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]",
+                    "relative px-2.5 lg:px-3 py-1.5 rounded-full text-[13px] font-medium transition-colors whitespace-nowrap hover:bg-black/5 dark:hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]",
                     active ? "text-foreground" : "text-foreground/70 hover:text-foreground"
                   )}
                 >
@@ -220,13 +220,13 @@ export function MorphingNav() {
       <nav
         aria-label="Primary"
         className={cn(
-          "fixed left-1/2 bottom-4 mb-[env(safe-area-inset-bottom)] z-50 flex md:hidden justify-between items-center px-2.5 py-2 gap-1 rounded-full surface-control transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] w-max will-change-transform print:hidden",
+          "fixed left-1/2 bottom-4 mb-[env(safe-area-inset-bottom)] z-50 flex md:hidden justify-between items-center px-1.5 py-1 gap-0.5 rounded-full surface-control transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] w-fit max-w-[calc(100vw-1rem)] will-change-transform print:hidden",
           hidden ? "translate-y-[160%] -translate-x-1/2" : "translate-y-0 -translate-x-1/2"
         )}
       >
-        <Link href="/" aria-label="THE SABBiR — home" onClick={() => sound.navigate()} className="flex items-center p-1">
-          <div className="relative w-7 h-7 overflow-hidden rounded-full border border-white/20">
-            <Image src="/assets/sabbir-uploaded-avatar.png" alt="" fill className="object-cover" sizes="32px" />
+        <Link href="/" aria-label="THE SABBiR — home" onClick={() => sound.navigate()} className="flex items-center p-0.5 shrink-0">
+          <div className="relative w-6 h-6 overflow-hidden rounded-full border border-white/20">
+            <Image src="/assets/sabbir-uploaded-avatar.png" alt="" fill className="object-cover" sizes="24px" />
           </div>
         </Link>
         <div className="flex items-center gap-0.5">
@@ -240,21 +240,21 @@ export function MorphingNav() {
                 aria-label={item.name}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "relative p-2 rounded-full transition-colors",
+                  "relative p-1.5 rounded-full transition-colors",
                   active ? "bg-[var(--color-primary)]/12" : "hover:bg-black/5 dark:hover:bg-white/10"
                 )}
               >
-                <item.icon className={cn("w-[18px] h-[18px] transition-colors", active ? "text-primary" : "text-ink-2")} />
+                <item.icon className={cn("w-4 h-4 transition-colors", active ? "text-primary" : "text-ink-2")} />
                 {item.badge && (
-                  <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-primary" />
+                  <span className="absolute top-0.5 right-0.5 w-1.5 h-1.5 rounded-full bg-primary" />
                 )}
               </Link>
             );
           })}
           <OSAppLauncherDrawer />
         </div>
-        <button onClick={openCmdk} className="p-2 rounded-full text-foreground/80 hover:text-foreground hover:bg-black/5 dark:hover:bg-white/10" aria-label="Open command menu">
-          <Search className="w-[18px] h-[18px] text-ink-2" />
+        <button onClick={openCmdk} className="p-1.5 rounded-full text-foreground/80 hover:text-foreground hover:bg-black/5 dark:hover:bg-white/10 shrink-0" aria-label="Open command menu">
+          <Search className="w-4 h-4 text-ink-2" />
         </button>
       </nav>
     </>
