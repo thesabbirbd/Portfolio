@@ -2290,7 +2290,7 @@ export function ToolsSuite() {
   const filteredSuperTools = useMemo(() => {
     let list = SUPER_TOOLS_CATALOG;
 
-    if (selectedCategory !== "All (55)") {
+    if (!selectedCategory.startsWith("All")) {
       list = list.filter((tool) => tool.category === selectedCategory);
     }
 
@@ -2315,7 +2315,7 @@ export function ToolsSuite() {
 
   // Determine which embedded dev tools match category/search
   const showDevTools = useMemo(() => {
-    if (selectedCategory === "All (43)") return true;
+    if (selectedCategory.startsWith("All")) return true;
     if (selectedCategory === "Database & SQL") return true;
     if (selectedCategory === "DevOps & Linux") return true;
     if (selectedCategory === "Business & POS") return true;
@@ -2335,11 +2335,11 @@ export function ToolsSuite() {
         onSelectCategory={setSelectedCategory}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
-        searchPlaceholder="Search 43 tools by name, tag, or utility (e.g. bcs, remittance, land, typing, subnet)..."
+        searchPlaceholder="Search 64 tools by name, tag, or utility (e.g. bcs, remittance, land, typing, subnet)..."
         sortBy={sortBy}
         onSortChange={setSortBy}
-        totalCount={43}
-        filteredCount={filteredSuperTools.length + (showDevTools ? 9 : 0)}
+        totalCount={SUPER_TOOLS_CATALOG.length + 8}
+        filteredCount={filteredSuperTools.length + (showDevTools ? 8 : 0)}
       />
 
       {/* 34 Everyday & Business Super-Tools Showcase */}

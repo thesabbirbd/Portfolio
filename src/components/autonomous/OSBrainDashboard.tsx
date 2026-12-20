@@ -33,8 +33,8 @@ export function OSBrainDashboard({ initialTelemetry }: Props) {
   const [syncLogs, setSyncLogs] = useState<string[]>([
     "System initialized at 2026-11-15T00:00:00Z.",
     "Crons scheduled: 0 */12 * * * (GitHub Actions Autonomous Agent).",
-    "55 workplace tools indexed & operational.",
-    "24 domain agents & 8 multi-agent swarms ready.",
+    "64 workplace tools indexed & operational.",
+    "30 domain agents & 10 multi-agent swarms ready.",
   ]);
   const [previewTitle, setPreviewTitle] = useState("Universal Everyday Super-App & Autonomous Engine");
   const [previewCategory, setPreviewCategory] = useState("ENGINEERING");
@@ -114,7 +114,7 @@ export function OSBrainDashboard({ initialTelemetry }: Props) {
               href="/hacks"
               className="inline-flex items-center gap-2 rounded-2xl border border-zinc-700 bg-zinc-800/80 px-5 py-3 text-sm font-semibold text-zinc-200 transition-colors hover:bg-zinc-700 hover:text-white"
             >
-              <span>Explore 36 Everyday Hacks</span>
+              <span>Explore 40 Everyday Hacks</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

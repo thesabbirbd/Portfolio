@@ -247,7 +247,7 @@ export function SuperAdminConsole() {
       for (const slug of ALL_STUDIO_SLUGS) {
         await apiCall("permission_set", { toolSlug: slug, accessMode: mode });
       }
-      setActionMessage(`Bulk updated all 43 tools to '${mode}' mode.`);
+      setActionMessage(`Bulk updated all 64 tools to '${mode}' mode.`);
       sound.confirm();
       loadAllData();
     } catch {}
@@ -729,11 +729,11 @@ export function SuperAdminConsole() {
                   <span>Top Used Studios &amp; Funnel Analytics</span>
                 </h2>
                 <p className="text-xs text-neutral-400 mt-0.5">
-                  Client-side exports, guest signups, and 24h ephemeral share creation telemetry across 43 tools.
+                  Client-side exports, guest signups, and 24h ephemeral share creation telemetry across 64 tools.
                 </p>
               </div>
               <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-bold self-start sm:self-auto">
-                43 Studios Monitored
+                64 Studios Monitored
               </span>
             </div>
 

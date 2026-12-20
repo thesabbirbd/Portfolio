@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-50976255",
+    "slug": "block-anthropic-traffic-from-your-websites",
+    "title": "Block Anthropic traffic from your websites",
+    "source": "HackerNews",
+    "sourceUrl": "https://github.com/LEXUGE/robotic",
+    "category": "DevOps & Containers",
+    "summary": "Block Anthropic traffic from your websites: High-signal engineering release & technical discussion (580 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "block anthropic traffic from your websites",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 580,
+    "publishedAt": "2026-12-20T12:37:23.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 580).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-50974454",
+    "slug": "typescript-s-new-content-mapper-api-is-a-big-deal",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "source": "HackerNews",
+    "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+    "category": "Trending Open-Source",
+    "summary": "TypeScript's new Content Mapper API is a big deal: High-signal engineering release & technical discussion (326 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in Trending Open-Source workflows and modern developer stacks.",
+    "seoKeywords": [
+      "typescript s new content mapper api is a big deal",
+      "trending open-source",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#TrendingOpenSource",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 326,
+    "publishedAt": "2026-12-20T07:48:49.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 326).",
+      "Categorized under Trending Open-Source for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "wasm-onnx-bg-removal",
     "slug": "wasm-onnx-bg-removal",
     "title": "Wasm ONNX Zero-Server Edge AI Breakthroughs",

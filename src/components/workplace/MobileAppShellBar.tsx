@@ -104,9 +104,9 @@ export function MobileAppShellBar({
         )}
       </div>
 
-      {/* Sticky Bottom Action Bar (< 768px) */}
+      {/* Sticky Bottom Action Bar (< 768px) — positioned cleanly above MorphingNav */}
       {showStickyBottomBar && (
-        <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-neutral-950/95 backdrop-blur-lg border-t border-neutral-800 p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] shadow-2xl flex items-center gap-2">
+        <div className="md:hidden sticky bottom-20 z-30 mt-4 rounded-2xl bg-neutral-950/95 backdrop-blur-lg border border-neutral-800 p-3 shadow-2xl flex items-center gap-2">
           {onShare && (
             <button
               type="button"

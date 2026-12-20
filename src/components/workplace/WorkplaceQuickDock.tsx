@@ -61,7 +61,7 @@ export function WorkplaceQuickDock({ currentSlug }: { currentSlug?: string }) {
           <span className="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
           <span className="font-semibold text-neutral-300">⚡ Workplace Quick-Switch Dock</span>
           <span className="hidden sm:inline text-[11px] text-neutral-500 font-mono">
-            (Jump between 43 Everyday Studios)
+            (Jump between 64 Everyday Studios)
           </span>
         </div>
         <div className="flex items-center gap-2">

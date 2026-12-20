@@ -219,7 +219,7 @@ export function StudioWorkspaceShell({
 
           {/* Embed Widget Generator Button */}
           <Link
-            href={`/tools/embed-widget-studio?widget=${slug}`}
+            href={`/tools/embed-widget-studio?widget=${resolvedSlug}`}
             onClick={() => sound.click()}
             className="p-1.5 rounded-lg bg-neutral-900 border border-neutral-800 text-neutral-400 hover:text-amber-300 transition-all text-xs flex items-center gap-1 font-mono text-[10px]"
             title="Embed this tool on your website as a free widget"
@@ -287,7 +287,40 @@ export function StudioWorkspaceShell({
             </span>
           </div>
 
-          {sampleLoaderSlot && <div className="shrink-0">{sampleLoaderSlot}</div>}
+          {sampleLoaderSlot ? (
+            <div className="shrink-0">{sampleLoaderSlot}</div>
+          ) : onLoadSample ? (
+            <button
+              type="button"
+              onClick={() => {
+                sound.click();
+                onLoadSample();
+              }}
+              className="shrink-0 px-3 py-1.5 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-300 hover:bg-amber-500/25 transition-all text-[11px] font-mono font-bold flex items-center gap-1.5"
+            >
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>⚡ ১-ক্লিক ডেমো ডেটা</span>
+            </button>
+          ) : null}
+        </div>
+      )}
+
+      {/* Summary Highlights Ribbon */}
+      {summaryHighlights && summaryHighlights.length > 0 && !isZenMode && (
+        <div className="mb-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          {summaryHighlights.map((item) => (
+            <div
+              key={item.label}
+              className="rounded-2xl border border-neutral-800 bg-neutral-950/90 px-4 py-3 shadow-sm"
+            >
+              <div className="text-[10px] font-mono uppercase tracking-wider text-neutral-400">
+                {item.label}
+              </div>
+              <div className="mt-1 text-base sm:text-lg font-bold font-mono text-amber-400">
+                {item.value}
+              </div>
+            </div>
+          ))}
         </div>
       )}
 
@@ -351,8 +384,30 @@ export function StudioWorkspaceShell({
 
       {/* Main Studio Viewport */}
       <main className="w-full">
+        {/* 2-Column Responsive Layout for Studios using inputSlot / previewSlot */}
+        {(inputSlot || previewSlot) && (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            {inputSlot && (
+              <section className="lg:col-span-5 rounded-3xl border border-neutral-800 bg-neutral-950/95 p-5 shadow-xl text-neutral-100">
+                {inputSlot}
+              </section>
+            )}
+            {previewSlot && (
+              <section
+                className={`${
+                  inputSlot ? "lg:col-span-7" : "lg:col-span-12"
+                } rounded-3xl border border-neutral-800 bg-neutral-950/95 p-5 shadow-xl text-neutral-100`}
+              >
+                {previewSlot}
+              </section>
+            )}
+          </div>
+        )}
+
         {/* On mobile, if controls or export tab is active, show only that slot */}
-        <div className={mobileTab === "canvas" ? "block" : "hidden md:block"}>{children}</div>
+        {children && (
+          <div className={mobileTab === "canvas" ? "block" : "hidden md:block"}>{children}</div>
+        )}
         {controlsSlot && (
           <div className={mobileTab === "controls" ? "block md:hidden mt-2" : "hidden"}>
             {controlsSlot}

@@ -370,7 +370,7 @@ export const OS_DRAWER_APPS: DrawerAppItem[] = [
     description: "১৫টি ওয়ার্কার এজেন্ট ও ১৫টি ক্লাউড ক্রন বট—সম্পূর্ণ ফ্রি।",
   },
   {
-    name: "8 Multi-Agent Swarms Studio",
+    name: "10 Multi-Agent Swarms Studio",
     banglaName: "৮টি মাল্টি-এজেন্ট সোয়ার্ম পাইপলাইন",
     href: "/agents#swarms",
     category: "autonomous",
@@ -502,7 +502,7 @@ export function OSAppLauncherDrawer() {
         <Grid className="w-3.5 h-3.5 text-primary" />
         <span className="hidden sm:inline">All Apps</span>
         <span className="text-[10px] font-mono px-1.5 py-0.2 rounded-full bg-primary/10 text-primary border border-primary/20 leading-none">
-          56
+          64
         </span>
       </button>
 

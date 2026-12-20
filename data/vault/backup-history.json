@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-20T15:21:41.382Z",
+    "sha256": "5a7c4201888a39f5e0b565c2c175ac3a347a825cda0fd60ad310d2bbea595089",
+    "stateHash": "1db49e9a2916541cb3fb133479ca4bc7157fa6a15a24d5b7e4f770f0cc220b77",
+    "sizeBytes": 3286,
+    "usersCount": 3,
+    "jobsCount": 1,
+    "sharesCount": 1,
+    "googleDriveSynced": false
+  },
+  {
     "timestamp": "2026-12-20T04:22:23.929Z",
     "sha256": "439f202a077a8a50c6886e7ea97e90a13e647a6c9876e1c23e33bb44ceb08295",
     "sizeBytes": 3286,
@@ -254,195 +264,6 @@
   {
     "timestamp": "2026-11-29T20:11:59.163Z",
     "sha256": "da67dc7b72bc58c1e9954e47ed6398fd8bada402d5b3694d445e0cf0ee6c92c4",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-29T06:36:17.966Z",
-    "sha256": "98b21c09f475e47c77facefdf1ebbace37c0b12992ab0be24bad8260c583c917",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-28T19:45:03.542Z",
-    "sha256": "26de8355eb2fcf4f6838f393773068d9789fc174cc526fc5d0fca0a853db2076",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-28T07:04:31.018Z",
-    "sha256": "0afda2ef26517476e7fbcccbe6ef37f6e93d176d3a13c2b4ce1af1965fba0493",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-27T20:54:53.489Z",
-    "sha256": "1119dfb6bbf29677f34aeffe8880072d290015fc599b11bb85e5dd3b524e7016",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-27T07:37:37.216Z",
-    "sha256": "ff0c914fac0a22bb760b3571928db06542cf851bfa0d5921b455bdd29a6e5ec6",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-26T21:11:49.780Z",
-    "sha256": "5beaca7d5cae7d5134072cca7cbb624f6126ab272e2aa9866a1f2f0393749dae",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-26T07:38:53.802Z",
-    "sha256": "26859235c2e653cce3ab5692ad21a476848fa55237678894cb4f5ad434cef18f",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-25T21:24:58.961Z",
-    "sha256": "6c0c53f142cf11709ae714f92a045f9b682ce12ce293e7e5417621fa3b8b6274",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-25T07:47:28.421Z",
-    "sha256": "33679725a82daae5e4f6d905e8518fa97b426aac7c1517c991c9d2b16c5ee0f0",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-24T22:09:03.819Z",
-    "sha256": "01fb88297814f98546e6b1891b63f71909d0d32cbc260027298625e8e175ebfc",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-24T09:12:54.683Z",
-    "sha256": "e53e81ae5a74792cc1798c10d042ad10d9351e30fbb34378476d381fda13870f",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-23T23:37:59.242Z",
-    "sha256": "a4d49efead1f0a1442e6ce1b1403c353515be3613af56dadc05b590e0e029ae8",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-23T06:44:46.967Z",
-    "sha256": "1258980c254b6b792351421599107f976907bf2b23141a2470d35bd495759b23",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-22T19:15:21.592Z",
-    "sha256": "b0048169f7ad5b1a3b308140edfb5d7ff91c7345619c6997f1173ad9895cfde2",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-22T05:55:57.425Z",
-    "sha256": "20da4682f4e53276320e38d4d405559faf20d84e8585bb5407ceaef1960bbcd5",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-21T18:54:55.006Z",
-    "sha256": "3d93fb20b9d88433405e8c4fa08ff0051a29a8baf200c2415187aa208625518c",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-21T06:24:51.280Z",
-    "sha256": "2212a5d07ca09d41549933525320fe39ad4abc9ebb8e1b040d4eac08412ecaa0",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-20T19:49:02.346Z",
-    "sha256": "f6fef13a468d753902400f6487e20bb6f13c497ba7599e5978931253f6bfb00e",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-20T06:33:15.291Z",
-    "sha256": "3a9909a00f5d118976e44554adbd5102c9c99ca7b05af57a12e74a514708f53b",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-19T20:16:54.464Z",
-    "sha256": "34a4a26f0147a7769b24100132dae5d4be39a88c3cf517ee834377a390d45a22",
-    "sizeBytes": 3286,
-    "usersCount": 3,
-    "jobsCount": 1,
-    "sharesCount": 1,
-    "googleDriveSynced": false
-  },
-  {
-    "timestamp": "2026-11-19T06:45:08.040Z",
-    "sha256": "1cd618bcfd70a19e12783024ba6a2c7f3dccb88eed65139717212f65a9d4cc11",
     "sizeBytes": 3286,
     "usersCount": 3,
     "jobsCount": 1,

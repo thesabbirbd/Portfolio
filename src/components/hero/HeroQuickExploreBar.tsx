@@ -27,19 +27,19 @@ interface QuickLinkItem {
 
 const QUICK_MODULES: QuickLinkItem[] = [
   {
-    name: "56 Workplace Tools",
+    name: "64 Workplace Tools",
     href: "/tools",
     icon: Wrench,
     tag: "Free Everyday Studios",
-    badge: "56 Tools",
+    badge: "64 Tools",
     color: "from-amber-500/20 to-orange-500/20 text-amber-500",
   },
   {
     name: "Autonomous Agents",
     href: "/agents",
     icon: Bot,
-    tag: "24 AI Domain Agents",
-    badge: "8 Swarms",
+    tag: "30 AI Domain Agents",
+    badge: "10 Swarms",
     color: "from-sky-500/20 to-blue-500/20 text-sky-400",
   },
   {
@@ -153,7 +153,7 @@ export function HeroQuickExploreBar() {
             <Sparkles className="w-3.5 h-3.5" />
           </span>
           <span className="text-xs font-mono font-bold uppercase tracking-wider text-ink">
-            Explore THE SABBiR OS Ecosystem · 56 Tools &amp; 24 Agents
+            Explore THE SABBiR OS Ecosystem · 64 Tools &amp; 30 Agents
           </span>
         </div>
         <Link

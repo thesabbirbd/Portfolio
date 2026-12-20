@@ -18,7 +18,7 @@ export const metadata = pageMetadata({
 
 export default function DashboardPage() {
   return (
-    <main className="min-h-screen bg-neutral-950 text-neutral-100 pt-20 pb-16">
+    <main className="min-h-screen bg-transparent text-ink pt-20 pb-16">
       <UserSaaSDashboard />
     </main>
   );

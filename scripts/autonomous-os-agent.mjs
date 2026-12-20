@@ -95,8 +95,11 @@ async function runAutonomousCycle() {
   for (const disc of discoveries) {
     const svgContent = generateSvgCover(disc.title, disc.category);
     const coverPath = path.join(COVERS_DIR, `${disc.slug}-cover.svg`);
-    fs.writeFileSync(coverPath, svgContent, "utf8");
-    console.log(`  ✓ Generated 16:9 Cover: ${disc.slug}-cover.svg`);
+    const prevSvg = fs.existsSync(coverPath) ? fs.readFileSync(coverPath, "utf8") : null;
+    if (prevSvg !== svgContent) {
+      fs.writeFileSync(coverPath, svgContent, "utf8");
+      console.log(`  ✓ Generated 16:9 Cover: ${disc.slug}-cover.svg`);
+    }
   }
 
   // Update auto-pulse registry as an array of full NewsStory objects
@@ -139,9 +142,13 @@ async function runAutonomousCycle() {
       ]
     }));
 
-  const updatedStories = [...newStoryEntries, ...existingStories];
-  fs.writeFileSync(PULSE_FILE, JSON.stringify(updatedStories, null, 2), "utf8");
-  console.log(`  ✓ Updated auto-pulse.json registry successfully (${updatedStories.length} total verified stories).`);
+  if (newStoryEntries.length === 0) {
+    console.log(`  ✓ auto-pulse.json already up to date (${existingStories.length} verified stories); skipping write.`);
+  } else {
+    const updatedStories = [...newStoryEntries, ...existingStories];
+    fs.writeFileSync(PULSE_FILE, JSON.stringify(updatedStories, null, 2), "utf8");
+    console.log(`  ✓ Updated auto-pulse.json registry successfully (${updatedStories.length} total verified stories).`);
+  }
   console.log("🚀 [THE SABBiR OS Brain] Autonomous Discovery Cycle Complete!");
 }
 

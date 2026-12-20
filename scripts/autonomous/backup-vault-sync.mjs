@@ -141,14 +141,24 @@ async function runVaultBackup() {
     },
   };
 
-  const secret = getVaultMasterSecret();
-  const envelope = encryptPayload(stateSnapshot, secret);
+  const stateDeterministicHash = crypto
+    .createHash("sha256")
+    .update(
+      JSON.stringify({
+        version: stateSnapshot.version,
+        users: stateSnapshot.users.map(({ createdAt: _c, ...rest }) => rest),
+        jobs: stateSnapshot.jobs.map(({ createdAt: _c, completedAt: _d, ...rest }) => rest),
+        shares: stateSnapshot.shares.map(({ createdAt: _c, expiresAt: _e, ...rest }) => rest),
+        superadminConfig: {
+          maintenanceMode: stateSnapshot.superadminConfig.maintenanceMode,
+          autoBackupEnabled: stateSnapshot.superadminConfig.autoBackupEnabled,
+          activeAgentsCount: stateSnapshot.superadminConfig.activeAgentsCount,
+        },
+      }),
+      "utf8"
+    )
+    .digest("hex");
 
-  fs.writeFileSync(VAULT_FILE, JSON.stringify(envelope, null, 2), "utf8");
-  console.log(`  ✓ Successfully wrote AES-256-GCM encrypted vault: ${VAULT_FILE}`);
-  console.log(`  ✓ SHA-256 Checksum: ${envelope.payloadSha256}`);
-
-  // Update backup history log
   let history = [];
   try {
     if (fs.existsSync(BACKUP_LOG)) {
@@ -156,9 +166,29 @@ async function runVaultBackup() {
     }
   } catch {}
 
+  const forceBackup = process.argv.includes("--force");
+  if (
+    !forceBackup &&
+    fs.existsSync(VAULT_FILE) &&
+    Array.isArray(history) &&
+    history.length > 0 &&
+    history[0]?.stateHash === stateDeterministicHash
+  ) {
+    console.log("  ℹ️ Vault state unchanged since last backup; skipping snapshot write.");
+    return;
+  }
+
+  const secret = getVaultMasterSecret();
+  const envelope = encryptPayload(stateSnapshot, secret);
+
+  fs.writeFileSync(VAULT_FILE, JSON.stringify(envelope, null, 2), "utf8");
+  console.log(`  ✓ Successfully wrote AES-256-GCM encrypted vault: ${VAULT_FILE}`);
+  console.log(`  ✓ SHA-256 Checksum: ${envelope.payloadSha256}`);
+
   history.unshift({
     timestamp,
     sha256: envelope.payloadSha256,
+    stateHash: stateDeterministicHash,
     sizeBytes: Buffer.byteLength(envelope.ciphertextHex, "utf8"),
     usersCount: stateSnapshot.users.length,
     jobsCount: stateSnapshot.jobs.length,
@@ -166,8 +196,8 @@ async function runVaultBackup() {
     googleDriveSynced: false,
   });
 
-  // Keep last 50 backup records
-  history = history.slice(0, 50);
+  // Keep last 30 backup records
+  history = history.slice(0, 30);
 
   // Optional: Google Drive Apps Script Webhook Sync
   const driveWebhook = process.env.GOOGLE_DRIVE_BACKUP_WEBHOOK_URL;

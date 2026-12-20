@@ -76,8 +76,8 @@ const COLUMNS = [
     links: [
       { href: "/os-brain", label: "Autonomous OS Brain Center" },
       { href: "/hacks", label: "40 Everyday Life & AI Hacks" },
-      { href: "/agents", label: "24 Autonomous Domain Agents" },
-      { href: "/agents#swarms", label: "8 Multi-Agent Swarms" },
+      { href: "/agents", label: "30 Autonomous Domain Agents" },
+      { href: "/agents#swarms", label: "10 Multi-Agent Swarms" },
       { href: "/tools/embed-widget-studio", label: "Embeddable Web Widgets" },
       { href: "/tools/password-vault-hash", label: "AES-GCM Password Vault" },
       { href: "/games", label: "6 DevOps CTF Games" },

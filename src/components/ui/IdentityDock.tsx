@@ -180,7 +180,7 @@ export function IdentityDock() {
       </AnimatePresence>
 
       {/* Dock: fixed base slot is bottom-centre; every repositioning is a transform. */}
-      <div className="fixed inset-x-0 bottom-4 md:bottom-6 short-landscape:bottom-3 mb-[env(safe-area-inset-bottom)] z-[45] flex justify-center pointer-events-none print:hidden">
+      <div className="fixed inset-x-0 bottom-4 md:bottom-6 short-landscape:bottom-3 mb-[env(safe-area-inset-bottom)] z-[45] hidden md:flex justify-center pointer-events-none print:hidden">
         <motion.div
           ref={dockRef}
           initial={{ opacity: 0, y: 40 }}
