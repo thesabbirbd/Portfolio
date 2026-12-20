@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn-50937697",
+    "slug": "rome-rise-and-fall-a-new-c64-strategy-game",
+    "title": "Rome: Rise and Fall – A new C64 strategy game",
+    "source": "HackerNews",
+    "sourceUrl": "https://windigoproductions.itch.io/rome-rise-and-fall",
+    "category": "DevOps & Containers",
+    "summary": "Rome: Rise and Fall – A new C64 strategy game: High-signal engineering release & technical discussion (116 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "rome rise and fall a new c64 strategy game",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 116,
+    "publishedAt": "2026-12-17T15:51:17.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 116).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-50945257",
     "slug": "we-still-need-to-memorise",
     "title": "We Still Need to Memorise",
