@@ -122,8 +122,8 @@ export function HeroQuickExploreBar() {
 
   return (
     <div className="w-full max-w-6xl mx-auto mt-6 sm:mt-10 pt-4 border-t border-line/60">
-      {/* Stage 062: Interactive Omnibar Trigger Pill */}
-      <div className="mb-4">
+      {/* Stage 062: Interactive Omnibar Trigger Pill (Desktop only — mobile uses bottom search button) */}
+      <div className="hidden md:block mb-4">
         <button
           type="button"
           onClick={() => {
@@ -147,27 +147,70 @@ export function HeroQuickExploreBar() {
         </button>
       </div>
 
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3 px-1">
-        <div className="flex items-center gap-2">
-          <span className="p-1 rounded-md bg-primary/10 text-primary">
-            <Sparkles className="w-3.5 h-3.5" />
-          </span>
-          <span className="text-xs font-mono font-bold uppercase tracking-wider text-ink">
-            Explore THE SABBiR OS Ecosystem · 64 Tools &amp; 30 Agents
-          </span>
+      {/* Mobile Ultra-Compact Ecosystem Strip (< 768px) */}
+      <div className="md:hidden space-y-2 py-1">
+        <div className="flex items-center justify-between gap-2 px-1">
+          <div className="flex items-center gap-1.5 min-w-0">
+            <span className="p-1 rounded-md bg-primary/10 text-primary shrink-0">
+              <Sparkles className="w-3 h-3" />
+            </span>
+            <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-ink truncate">
+              THE SABBiR OS · 64 Tools &amp; 30 Agents
+            </span>
+          </div>
+          <Link
+            href="/explore"
+            onClick={() => sound.navigate()}
+            className="text-[11px] font-mono font-semibold text-primary hover:underline flex items-center gap-0.5 shrink-0"
+          >
+            <span>Explore</span>
+            <ArrowRight className="w-3 h-3" />
+          </Link>
         </div>
-        <Link
-          href="/explore"
-          onClick={() => sound.navigate()}
-          className="text-[11px] font-mono text-ink-3 hover:text-primary transition flex items-center gap-1 group self-start sm:self-auto"
-        >
-          <span>View Master Directory (137+ Routes)</span>
-          <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
-        </Link>
+
+        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          {[
+            { name: "64 Tools", href: "/tools" },
+            { name: "30 Agents", href: "/agents" },
+            { name: "OS Brain", href: "/os-brain" },
+            { name: "40 Hacks", href: "/hacks" },
+            { name: "Rank", href: "/leaderboard" },
+          ].map((pill) => (
+            <Link
+              key={pill.name}
+              href={pill.href}
+              onClick={() => sound.navigate()}
+              className="shrink-0 px-2.5 py-1 rounded-full bg-surface/90 border border-line text-[11px] font-mono font-semibold text-ink hover:border-primary/50 hover:text-primary transition-colors"
+            >
+              {pill.name}
+            </Link>
+          ))}
+        </div>
       </div>
 
-      {/* Grid of Quick Action Cards */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-3">
+      {/* Desktop Header + 5-Card Grid + Segmented Switcher (>= 768px) */}
+      <div className="hidden md:block">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3 px-1">
+          <div className="flex items-center gap-2">
+            <span className="p-1 rounded-md bg-primary/10 text-primary">
+              <Sparkles className="w-3.5 h-3.5" />
+            </span>
+            <span className="text-xs font-mono font-bold uppercase tracking-wider text-ink">
+              Explore THE SABBiR OS Ecosystem · 64 Tools &amp; 30 Agents
+            </span>
+          </div>
+          <Link
+            href="/explore"
+            onClick={() => sound.navigate()}
+            className="text-[11px] font-mono text-ink-3 hover:text-primary transition flex items-center gap-1 group self-start sm:self-auto"
+          >
+            <span>View Master Directory (137+ Routes)</span>
+            <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
+          </Link>
+        </div>
+
+        {/* Grid of Quick Action Cards */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-3">
         {QUICK_MODULES.map((item) => {
           const Icon = item.icon;
           return (
@@ -243,6 +286,7 @@ export function HeroQuickExploreBar() {
             </Link>
           ))}
         </div>
+      </div>
       </div>
     </div>
   );

@@ -7,10 +7,10 @@ export const CV_PDF = "/cv/Md-Sabbirul-Islam-Khan-CV-2026.pdf";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/thesabbirbd/";
 
 export const HEADLINE = "Aspiring Backend & DevOps Engineer";
-export const FOCUS_LINE = "IT Support • NOC • Linux • Networking • Python • AI-Assisted Projects";
+export const FOCUS_LINE = "IT Support • NOC • Linux • Networking • Python • Docker • AI-Assisted Projects";
 
 export const SUMMARY =
-  "Management student and aspiring Backend & DevOps Engineer with practical experience in IT support and NOC-oriented technical environments, plus growing exposure to Linux, networking, Python, Docker, backend technologies and AI-assisted project development. Strongest in troubleshooting, technical support, networking and systems; backend and DevOps are the main growth direction.";
+  "Management student and aspiring Backend & DevOps Engineer with hands-on experience as Chief Product Manager (Contract) at Aiyaar and in IT support and NOC-oriented technical environments. Strongest practical foundation in troubleshooting, technical support, networking, Linux systems, and technology operations, complemented by hands-on exposure to Python, FastAPI, Docker, Kubernetes, Terraform, CI/CD, observability, and AI-assisted project development. Seeking an entry-level IT, NOC, Systems, Backend, or DevOps/SRE-oriented role where I can contribute immediately and grow through real-world engineering work.";
 
 export type WorkItem = {
   title: string;

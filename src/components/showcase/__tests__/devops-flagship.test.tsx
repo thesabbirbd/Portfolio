@@ -1,6 +1,6 @@
 import React from "react";
 import { describe, it, expect, afterEach } from "vitest";
-import { render, screen, fireEvent, cleanup } from "@testing-library/react";
+import { render, screen, fireEvent, cleanup, waitFor } from "@testing-library/react";
 import { DevOpsFlagshipShowcase } from "../DevOpsFlagshipShowcase";
 import { ResumeInterface } from "@/components/resume/ResumeInterface";
 import { DEVOPS_FLAGSHIP } from "@/data/devops-flagship";
@@ -31,7 +31,7 @@ describe("Production DevOps Blueprint v1.0.0 Flagship Showcase", () => {
     expect(ciLink.getAttribute("href")).toBe(DEVOPS_FLAGSHIP.links.ciRun);
   });
 
-  it("switches pipeline stage readout, screenshot tabs, and opens/closes zoom lightbox", () => {
+  it("switches pipeline stage readout, screenshot tabs, and opens/closes zoom lightbox", async () => {
     render(<DevOpsFlagshipShowcase variant="full" />);
 
     const stageBtn = screen.getByRole("button", { name: /STAGE 03/i });
@@ -48,7 +48,7 @@ describe("Production DevOps Blueprint v1.0.0 Flagship Showcase", () => {
 
     const closeBtn = screen.getByRole("button", { name: /Close zoomed screenshot/i });
     fireEvent.click(closeBtn);
-    expect(screen.queryByRole("dialog")).toBeNull();
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
   });
 
   it("renders compact variant cleanly on Home without image clutter", () => {

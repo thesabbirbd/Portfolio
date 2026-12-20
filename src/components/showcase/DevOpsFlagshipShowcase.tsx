@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
 import Link from "next/link";
+import { AnimatePresence, motion } from "framer-motion";
 import {
   CheckCircle2,
   ChevronDown,
@@ -20,6 +21,8 @@ import {
 import { DEVOPS_FLAGSHIP } from "@/data/devops-flagship";
 import { sound } from "@/lib/sound";
 import { cn } from "@/lib/utils";
+
+const SMOOTH_EASE = [0.22, 1, 0.36, 1] as const;
 
 export interface DevOpsFlagshipShowcaseProps {
   variant?: "compact" | "full";
@@ -72,11 +75,11 @@ export function DevOpsFlagshipShowcase({
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-line pb-5">
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-bold uppercase tracking-wider bg-[#FF6A00]/15 text-[#FF6A00] border border-[#FF6A00]/30">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-bold uppercase tracking-wider bg-primary/15 text-primary border border-primary/30">
               <Layers className="w-3.5 h-3.5" />
               Featured Cloud &amp; DevOps Flagship
             </span>
-            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-[#0D7A4E]/15 text-[#0D7A4E] dark:text-emerald-400 border border-[#0D7A4E]/30">
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-ok/15 text-ok border border-ok/30">
               <CheckCircle2 className="w-3.5 h-3.5" />
               CI Green · {DEVOPS_FLAGSHIP.releaseTag}
             </span>
@@ -84,7 +87,7 @@ export function DevOpsFlagshipShowcase({
 
           <h3 className="text-2xl sm:text-3xl font-black tracking-tight text-ink">
             {DEVOPS_FLAGSHIP.title}{" "}
-            <span className="text-base sm:text-lg font-mono font-bold text-[#FF6A00]">
+            <span className="text-base sm:text-lg font-mono font-bold text-primary">
               ({DEVOPS_FLAGSHIP.releaseTag})
             </span>
           </h3>
@@ -127,7 +130,7 @@ export function DevOpsFlagshipShowcase({
             onClick={() => sound.click()}
             className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-surface border border-line hover:border-primary/50 text-ink transition-colors"
           >
-            <Tag className="w-3.5 h-3.5 text-[#FF6A00]" />
+            <Tag className="w-3.5 h-3.5 text-primary" />
             <span>Release {DEVOPS_FLAGSHIP.releaseTag}</span>
           </a>
 
@@ -136,7 +139,7 @@ export function DevOpsFlagshipShowcase({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sound.click()}
-            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-[#0D7A4E]/10 border border-[#0D7A4E]/30 hover:bg-[#0D7A4E]/20 text-[#0D7A4E] dark:text-emerald-400 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-ok/10 border border-ok/30 hover:bg-ok/20 text-ok transition-colors"
           >
             <ShieldCheck className="w-3.5 h-3.5" />
             <span>Live CI Proof</span>
@@ -145,7 +148,7 @@ export function DevOpsFlagshipShowcase({
           <Link
             href={DEVOPS_FLAGSHIP.links.caseStudy}
             onClick={() => sound.navigate()}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-[#FF6A00] hover:bg-[#e55f00] text-white transition-colors shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-primary hover:bg-primary/90 text-on-primary transition-colors shadow-sm"
           >
             <span>Read Full Case Study</span>
             <ChevronRight className="w-3.5 h-3.5" />
@@ -157,8 +160,8 @@ export function DevOpsFlagshipShowcase({
       <div className="space-y-3">
         <div className="flex items-center justify-between text-xs font-mono text-ink-3">
           <span className="inline-flex items-center gap-1.5 uppercase tracking-wider font-semibold">
-            <Terminal className="w-3.5 h-3.5 text-[#FF6A00]" />
-            Interactive Delivery Pipeline (Click stage to inspect)
+            <Terminal className="w-3.5 h-3.5 text-primary" />
+            Interactive Delivery Pipeline (Click or hover stage to inspect)
           </span>
           <span className="hidden sm:inline">5 Verified Stages</span>
         </div>
@@ -167,9 +170,12 @@ export function DevOpsFlagshipShowcase({
           {DEVOPS_FLAGSHIP.pipelineStages.map((stage, idx) => {
             const active = idx === activeStageIdx;
             return (
-              <button
+              <motion.button
                 key={stage.id}
                 type="button"
+                whileHover={{ y: -2 }}
+                whileTap={{ scale: 0.98 }}
+                transition={{ duration: 0.18, ease: SMOOTH_EASE }}
                 onClick={() => {
                   sound.click();
                   setActiveStageIdx(idx);
@@ -177,44 +183,52 @@ export function DevOpsFlagshipShowcase({
                 onMouseEnter={() => setActiveStageIdx(idx)}
                 aria-pressed={active}
                 className={cn(
-                  "text-left p-3 rounded-2xl border transition-all flex flex-col gap-1",
+                  "text-left p-3 rounded-2xl border transition-colors flex flex-col gap-1",
                   active
-                    ? "bg-[#0F172A] text-white border-[#FF6A00] shadow-md"
+                    ? "bg-[#0F172A] text-white border-primary shadow-md"
                     : "bg-surface/60 hover:bg-muted/60 text-ink border-line"
                 )}
               >
                 <span
                   className={cn(
                     "text-[10px] font-mono font-bold",
-                    active ? "text-[#FF6A00]" : "text-ink-3"
+                    active ? "text-primary" : "text-ink-3"
                   )}
                 >
                   STAGE {stage.step}
                 </span>
                 <span className="text-xs font-bold leading-snug">{stage.title}</span>
-              </button>
+              </motion.button>
             );
           })}
         </div>
 
-        {/* Compact Pipeline Readout Bar */}
-        <div className="rounded-2xl bg-[#0F172A] text-slate-100 border border-slate-800 px-4 py-3 flex flex-col md:flex-row md:items-center justify-between gap-2.5">
-          <div className="text-xs">
-            <span className="font-mono font-bold text-[#FF6A00] mr-2">
-              [{activeStage.step}] {activeStage.title}:
-            </span>
-            <span className="text-slate-300">{activeStage.summary}</span>
-          </div>
-          <div className="flex flex-wrap gap-1.5">
-            {activeStage.deliverables.map((item) => (
-              <span
-                key={item}
-                className="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-800/90 text-emerald-300 border border-slate-700"
-              >
-                {item}
+        {/* Compact Pipeline Readout Bar with Smooth Transition */}
+        <div className="rounded-2xl bg-[#0F172A] text-slate-100 border border-slate-800 px-4 py-3 overflow-hidden">
+          <motion.div
+            key={activeStage.id}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.22, ease: SMOOTH_EASE }}
+            className="flex flex-col md:flex-row md:items-center justify-between gap-2.5"
+          >
+            <div className="text-xs">
+              <span className="font-mono font-bold text-primary mr-2">
+                [{activeStage.step}] {activeStage.title}:
               </span>
-            ))}
-          </div>
+              <span className="text-slate-300">{activeStage.summary}</span>
+            </div>
+            <div className="flex flex-wrap gap-1.5">
+              {activeStage.deliverables.map((item) => (
+                <span
+                  key={item}
+                  className="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-800/90 text-emerald-300 border border-slate-700"
+                >
+                  {item}
+                </span>
+              ))}
+            </div>
+          </motion.div>
         </div>
       </div>
 
@@ -230,9 +244,9 @@ export function DevOpsFlagshipShowcase({
         {DEVOPS_FLAGSHIP.kpis.map((kpi) => (
           <div
             key={kpi.label}
-            className="rounded-2xl bg-surface/80 backdrop-blur-md border border-line p-3.5 flex flex-col justify-between gap-1"
+            className="rounded-2xl bg-surface/80 backdrop-blur-md border border-line p-3.5 flex flex-col justify-between gap-1 hover:border-primary/40 transition-colors"
           >
-            <div className="text-sm font-black tracking-tight text-[#FF6A00]">
+            <div className="text-sm font-black tracking-tight text-primary">
               {kpi.label}
             </div>
             <p className="text-[11px] text-ink-2 leading-relaxed">{kpi.detail}</p>
@@ -266,7 +280,7 @@ export function DevOpsFlagshipShowcase({
                       className={cn(
                         "px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors",
                         selected
-                          ? "bg-[#0F172A] text-white border-[#FF6A00]"
+                          ? "bg-[#0F172A] text-white border-primary"
                           : "bg-surface/70 text-ink-2 border-line hover:text-ink"
                       )}
                     >
@@ -283,38 +297,45 @@ export function DevOpsFlagshipShowcase({
                   sound.modalOpen();
                   setZoomOpen(true);
                 }}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-mono font-semibold border border-line bg-surface hover:border-primary/50 text-ink self-start sm:self-auto"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-mono font-semibold border border-line bg-surface hover:border-primary/50 text-ink self-start sm:self-auto transition-colors"
               >
-                <ZoomIn className="w-3.5 h-3.5 text-[#FF6A00]" />
+                <ZoomIn className="w-3.5 h-3.5 text-primary" />
                 <span>Click to Zoom</span>
               </button>
             </div>
 
             <div className="rounded-2xl border border-line bg-[#0F172A] overflow-hidden shadow-md">
-              <button
-                type="button"
-                onClick={() => {
-                  sound.modalOpen();
-                  setZoomOpen(true);
-                }}
-                className="block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6A00]"
-                aria-label={`Zoom ${activeShot.title}`}
+              <motion.div
+                key={activeShot.id}
+                initial={{ opacity: 0, scale: 0.99 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.22, ease: SMOOTH_EASE }}
               >
-                <Image
-                  src={activeShot.src}
-                  alt={activeShot.title}
-                  width={activeShot.width}
-                  height={activeShot.height}
-                  unoptimized
-                  className="w-full h-auto max-h-[460px] object-contain mx-auto bg-[#0B1120]"
-                />
-              </button>
-              <div className="px-4 py-2.5 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-300">
-                <span>{activeShot.caption}</span>
-                <span className="font-mono text-[11px] text-emerald-400">
-                  Grafana :3000 · Captured from Live Stack
-                </span>
-              </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      sound.modalOpen();
+                      setZoomOpen(true);
+                    }}
+                    className="block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    aria-label={`Zoom ${activeShot.title}`}
+                  >
+                    <Image
+                      src={activeShot.src}
+                      alt={activeShot.title}
+                      width={activeShot.width}
+                      height={activeShot.height}
+                      unoptimized
+                      className="w-full h-auto max-h-[460px] object-contain mx-auto bg-[#0B1120]"
+                    />
+                  </button>
+                  <div className="px-4 py-2.5 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-300">
+                    <span>{activeShot.caption}</span>
+                    <span className="font-mono text-[11px] text-emerald-400">
+                      Grafana :3000 · Captured from Live Stack
+                    </span>
+                  </div>
+              </motion.div>
             </div>
           </div>
 
@@ -345,24 +366,34 @@ export function DevOpsFlagshipShowcase({
                         <span>{ch.title}</span>
                         <ChevronDown
                           className={cn(
-                            "w-4 h-4 text-ink-3 shrink-0 transition-transform",
+                            "w-4 h-4 text-ink-3 shrink-0 transition-transform duration-200",
                             isOpen && "rotate-180"
                           )}
                         />
                       </button>
-                      {isOpen && (
-                        <div className="px-4 pb-3.5 pt-1 text-xs space-y-1.5 border-t border-line/60 text-ink-2">
-                          <p>
-                            <strong className="text-ink">Symptom:</strong> {ch.symptom}
-                          </p>
-                          <p>
-                            <strong className="text-ink">Resolution:</strong> {ch.resolution}
-                          </p>
-                          <p className="text-[#0D7A4E] dark:text-emerald-400 font-semibold">
-                            ✓ {ch.verifiedProof}
-                          </p>
-                        </div>
-                      )}
+                      <AnimatePresence initial={false}>
+                        {isOpen && (
+                          <motion.div
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: "auto", opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.24, ease: SMOOTH_EASE }}
+                            className="overflow-hidden"
+                          >
+                            <div className="px-4 pb-3.5 pt-1 text-xs space-y-1.5 border-t border-line/60 text-ink-2">
+                              <p>
+                                <strong className="text-ink">Symptom:</strong> {ch.symptom}
+                              </p>
+                              <p>
+                                <strong className="text-ink">Resolution:</strong> {ch.resolution}
+                              </p>
+                              <p className="text-ok font-semibold">
+                                ✓ {ch.verifiedProof}
+                              </p>
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
                     </div>
                   );
                 })}
@@ -380,36 +411,46 @@ export function DevOpsFlagshipShowcase({
                     <span>7 Core Steps + 5 Production Bonuses Summary (PR #1 &amp; PR #2)</span>
                     <ChevronDown
                       className={cn(
-                        "w-4 h-4 text-ink-3 shrink-0 transition-transform",
+                        "w-4 h-4 text-ink-3 shrink-0 transition-transform duration-200",
                         showDeliverables && "rotate-180"
                       )}
                     />
                   </button>
-                  {showDeliverables && (
-                    <div className="px-4 pb-3.5 pt-1 text-xs space-y-2 border-t border-line/60 text-ink-2">
-                      {DEVOPS_FLAGSHIP.deliverablesSummary.map((line) => (
-                        <p key={line}>{line}</p>
-                      ))}
-                      <div className="flex flex-wrap gap-3 pt-1 font-mono">
-                        <a
-                          href={DEVOPS_FLAGSHIP.links.pr1}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-[#FF6A00] hover:underline"
-                        >
-                          PR #1 (Core + CVE Patch) ↗
-                        </a>
-                        <a
-                          href={DEVOPS_FLAGSHIP.links.pr2}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-[#FF6A00] hover:underline"
-                        >
-                          PR #2 (5 Bonuses + Helm/Cosign/Ansible) ↗
-                        </a>
-                      </div>
-                    </div>
-                  )}
+                  <AnimatePresence initial={false}>
+                    {showDeliverables && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.24, ease: SMOOTH_EASE }}
+                        className="overflow-hidden"
+                      >
+                        <div className="px-4 pb-3.5 pt-1 text-xs space-y-2 border-t border-line/60 text-ink-2">
+                          {DEVOPS_FLAGSHIP.deliverablesSummary.map((line) => (
+                            <p key={line}>{line}</p>
+                          ))}
+                          <div className="flex flex-wrap gap-3 pt-1 font-mono">
+                            <a
+                              href={DEVOPS_FLAGSHIP.links.pr1}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-primary hover:underline"
+                            >
+                              PR #1 (Core + CVE Patch) ↗
+                            </a>
+                            <a
+                              href={DEVOPS_FLAGSHIP.links.pr2}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-primary hover:underline"
+                            >
+                              PR #2 (5 Bonuses + Helm/Cosign/Ansible) ↗
+                            </a>
+                          </div>
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
                 </div>
               </div>
             </div>
@@ -417,53 +458,64 @@ export function DevOpsFlagshipShowcase({
         </div>
       )}
 
-      {/* Lightbox Portal */}
-      {zoomOpen &&
-        mounted &&
+      {/* Lightbox Portal with Smooth Fade/Scale */}
+      {mounted &&
         createPortal(
-          <div
-            role="dialog"
-            aria-modal="true"
-            aria-label={activeShot.title}
-            onClick={() => {
-              setZoomOpen(false);
-              zoomTriggerRef.current?.focus();
-            }}
-            className="fixed inset-0 z-[99999] bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
-          >
-            <div
-              onClick={(e) => e.stopPropagation()}
-              className="relative max-w-5xl w-full rounded-2xl bg-[#0F172A] border border-slate-700 overflow-hidden shadow-2xl"
-            >
-              <div className="flex items-center justify-between px-4 py-3 border-b border-slate-800 text-white">
-                <span className="text-xs sm:text-sm font-bold">{activeShot.title}</span>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setZoomOpen(false);
-                    zoomTriggerRef.current?.focus();
-                  }}
-                  aria-label="Close zoomed screenshot"
-                  className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200"
+          <AnimatePresence>
+            {zoomOpen && (
+              <motion.div
+                role="dialog"
+                aria-modal="true"
+                aria-label={activeShot.title}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.2, ease: SMOOTH_EASE }}
+                onClick={() => {
+                  setZoomOpen(false);
+                  zoomTriggerRef.current?.focus();
+                }}
+                className="fixed inset-0 z-[99999] bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
+              >
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.96 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.96 }}
+                  transition={{ duration: 0.2, ease: SMOOTH_EASE }}
+                  onClick={(e) => e.stopPropagation()}
+                  className="relative max-w-5xl w-full rounded-2xl bg-[#0F172A] border border-slate-700 overflow-hidden shadow-2xl"
                 >
-                  <X className="w-4 h-4" />
-                </button>
-              </div>
-              <div className="p-3 bg-[#0B1120]">
-                <Image
-                  src={activeShot.src}
-                  alt={activeShot.title}
-                  width={activeShot.width}
-                  height={activeShot.height}
-                  unoptimized
-                  className="w-full h-auto max-h-[78vh] object-contain mx-auto"
-                />
-              </div>
-              <div className="px-4 py-2.5 border-t border-slate-800 text-xs text-slate-300">
-                {activeShot.caption}
-              </div>
-            </div>
-          </div>,
+                  <div className="flex items-center justify-between px-4 py-3 border-b border-slate-800 text-white">
+                    <span className="text-xs sm:text-sm font-bold">{activeShot.title}</span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setZoomOpen(false);
+                        zoomTriggerRef.current?.focus();
+                      }}
+                      aria-label="Close zoomed screenshot"
+                      className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+                  <div className="p-3 bg-[#0B1120]">
+                    <Image
+                      src={activeShot.src}
+                      alt={activeShot.title}
+                      width={activeShot.width}
+                      height={activeShot.height}
+                      unoptimized
+                      className="w-full h-auto max-h-[78vh] object-contain mx-auto"
+                    />
+                  </div>
+                  <div className="px-4 py-2.5 border-t border-slate-800 text-xs text-slate-300">
+                    {activeShot.caption}
+                  </div>
+                </motion.div>
+              </motion.div>
+            )}
+          </AnimatePresence>,
           document.body
         )}
     </section>
