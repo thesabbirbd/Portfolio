@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-50983207",
+    "slug": "goodbye-anthropic",
+    "title": "Goodbye, Anthropic",
+    "source": "HackerNews",
+    "sourceUrl": "https://verne.sh/goodbye-anthropic/",
+    "category": "Backend & Cloud",
+    "summary": "Goodbye, Anthropic: High-signal engineering release & technical discussion (471 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in Backend & Cloud workflows and modern developer stacks.",
+    "seoKeywords": [
+      "goodbye anthropic",
+      "backend & cloud",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#BackendCloud",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 471,
+    "publishedAt": "2026-12-20T23:50:36.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 471).",
+      "Categorized under Backend & Cloud for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-50983657",
+    "slug": "anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-by-cr",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "source": "HackerNews",
+    "sourceUrl": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "category": "AI & LLMs",
+    "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography: High-signal engineering release & technical discussion (242 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "anthropic s endgame ai guardrails enforced by law verified by cr",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 242,
+    "publishedAt": "2026-12-21T00:41:17.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 242).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-50937697",
     "slug": "rome-rise-and-fall-a-new-c64-strategy-game",
     "title": "Rome: Rise and Fall – A new C64 strategy game",
