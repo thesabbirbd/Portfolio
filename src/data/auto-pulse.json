@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-50999227",
+    "slug": "i-can-t-give-you-that-tokenizer",
+    "title": "\"I can't give you that tokenizer\"",
+    "source": "HackerNews",
+    "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "category": "DevOps & Containers",
+    "summary": "\"I can't give you that tokenizer\": High-signal engineering release & technical discussion (1401 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "i can t give you that tokenizer",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1401,
+    "publishedAt": "2026-12-21T23:34:20.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1401).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51000756",
+    "slug": "kimi-k3-2-flash",
+    "title": "Kimi K3.2 Flash",
+    "source": "HackerNews",
+    "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "category": "DevOps & Containers",
+    "summary": "Kimi K3.2 Flash: High-signal engineering release & technical discussion (335 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "kimi k3 2 flash",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 335,
+    "publishedAt": "2026-12-22T02:10:43.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 335).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-50983207",
     "slug": "goodbye-anthropic",
     "title": "Goodbye, Anthropic",
