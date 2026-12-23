@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51012156",
+    "slug": "starship-caught",
+    "title": "Starship Caught",
+    "source": "HackerNews",
+    "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "category": "DevOps & Containers",
+    "summary": "Starship Caught: High-signal engineering release & technical discussion (1228 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "starship caught",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1228,
+    "publishedAt": "2026-12-22T19:46:26.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1228).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51008586",
+    "slug": "mistral-discovery-frontier-ai-in-the-hands-of-scientists",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "source": "HackerNews",
+    "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+    "category": "AI & LLMs",
+    "summary": "Mistral Discovery: Frontier AI in the hands of scientists: High-signal engineering release & technical discussion (1385 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "mistral discovery frontier ai in the hands of scientists",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1385,
+    "publishedAt": "2026-12-22T15:58:09.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1385).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-50999227",
     "slug": "i-can-t-give-you-that-tokenizer",
     "title": "\"I can't give you that tokenizer\"",
