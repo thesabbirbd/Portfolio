@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51032133",
+    "slug": "a-sonnet-for-another-machine",
+    "title": "A sonnet for another machine",
+    "source": "HackerNews",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "category": "DevOps & Containers",
+    "summary": "A sonnet for another machine: High-signal engineering release & technical discussion (198 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "a sonnet for another machine",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 198,
+    "publishedAt": "2026-12-24T02:13:48.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 198).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-50999769",
+    "slug": "we-are-entering-the-software-singularity",
+    "title": "We are entering the software singularity",
+    "source": "HackerNews",
+    "sourceUrl": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "category": "DevOps & Containers",
+    "summary": "We are entering the software singularity: High-signal engineering release & technical discussion (525 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "we are entering the software singularity",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 525,
+    "publishedAt": "2026-12-22T00:22:44.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 525).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51012156",
     "slug": "starship-caught",
     "title": "Starship Caught",
