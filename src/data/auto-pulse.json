@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51027595",
+    "slug": "open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "source": "HackerNews",
+    "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "category": "AI & LLMs",
+    "summary": "Open-source AI backers are organizing for a Washington fight: High-signal engineering release & technical discussion (1232 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "open source ai backers are organizing for a washington fight",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1232,
+    "publishedAt": "2026-12-23T19:17:45.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1232).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-50991550",
+    "slug": "getting-started-with-open-models",
+    "title": "Getting Started with Open Models",
+    "source": "HackerNews",
+    "sourceUrl": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "category": "AI & LLMs",
+    "summary": "Getting Started with Open Models: High-signal engineering release & technical discussion (839 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "getting started with open models",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 839,
+    "publishedAt": "2026-12-21T14:59:51.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 839).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51032133",
     "slug": "a-sonnet-for-another-machine",
     "title": "A sonnet for another machine",
