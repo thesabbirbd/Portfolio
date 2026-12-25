@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T11:07:49.978Z",
+  "lastUpdated": "2026-12-25T11:17:29.810Z",
   "source": "Bangladesh Bank & BAJUS Official Rates (Auto-Synced)",
   "currency": {
-    "usdRemittance": 125.08,
-    "usdCash": 127.58,
-    "eur": 133.56,
-    "gbp": 159.5,
-    "sar": 33.35,
-    "aed": 34.06,
-    "myr": 29.99
+    "usdRemittance": 124.97,
+    "usdCash": 127.47,
+    "eur": 133.76,
+    "gbp": 159.73,
+    "sar": 33.32,
+    "aed": 34.03,
+    "myr": 30.05
   },
   "goldBajusPerBhori": {
     "22k": 142500,
