@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51052051",
+    "slug": "freenet-1-0",
+    "title": "Freenet 1.0",
+    "source": "HackerNews",
+    "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
+    "category": "DevOps & Containers",
+    "summary": "Freenet 1.0: High-signal engineering release & technical discussion (860 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "freenet 1 0",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 860,
+    "publishedAt": "2026-12-25T18:01:56.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 860).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51054983",
+    "slug": "evil-attractor-states-in-llms",
+    "title": "Evil Attractor States in LLMs",
+    "source": "HackerNews",
+    "sourceUrl": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "category": "AI & LLMs",
+    "summary": "Evil Attractor States in LLMs: High-signal engineering release & technical discussion (138 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "evil attractor states in llms",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 138,
+    "publishedAt": "2026-12-25T23:17:07.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 138).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51027595",
     "slug": "open-source-ai-backers-are-organizing-for-a-washington-fight",
     "title": "Open-source AI backers are organizing for a Washington fight",
