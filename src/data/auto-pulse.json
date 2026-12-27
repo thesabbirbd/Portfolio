@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51062875",
+    "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "HackerNews",
+    "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "category": "AI & LLMs",
+    "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later: High-signal engineering release & technical discussion (857 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "frontier ai arrives in laptop sized open models approximately 11",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 857,
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 857).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51066798",
+    "slug": "is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "source": "HackerNews",
+    "sourceUrl": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "category": "DevOps & Containers",
+    "summary": "Is buffer overflow detection already clean in Qwen3-32B?: High-signal engineering release & technical discussion (137 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "is buffer overflow detection already clean in qwen3 32b",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 137,
+    "publishedAt": "2026-12-26T21:18:28.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 137).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51052051",
     "slug": "freenet-1-0",
     "title": "Freenet 1.0",
@@ -1169,75 +1229,5 @@
     "isNew": true,
     "addedAt": "2026-11-15",
     "relatedToolSlug": "password-vault-hash"
-  },
-  {
-    "id": "bangladesh-energy-grid-ips-solar-calculator",
-    "slug": "bangladesh-energy-grid-ips-solar-calculator",
-    "title": "BERC Step Tariffs and Domestic Solar-IPS Hybrid Microgrid Economics",
-    "source": "THE SABBiR Infrastructure Research",
-    "sourceUrl": "https://sabbir.nav.bd/tools/electricity-solar-calculator",
-    "category": "Engineering & Architecture",
-    "summary": "Deep engineering analysis of Bangladesh Energy Regulatory Commission residential slabs, inverter efficiency curves, and tall tubular battery sizing models.",
-    "coverImage": "https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Models BERC progressive 6-step tariffs with 5% VAT and demand charges accurately.",
-      "Calculates inverter VA requirements and tubular battery Ah capacity based on realistic load profiles.",
-      "Reduces battery degradation through optimized Depth-of-Discharge (DoD) thresholds."
-    ],
-    "contentBody": "## Technical Overview\n\nUrban power consumers in Dhaka and Chittagong face escalating step tariffs alongside peak-summer load shedding. By accurately modeling appliance wattage, inverter power factors, and solar PV insolation, households can optimize battery life and minimize utility expenditures.\n\n### Companion Studio\n\nSize your backup IPS and estimate monthly DESCO/Palli Bidyut bills at [THE SABBiR Electricity & Solar Sizer](/tools/electricity-solar-calculator).\n\n> 💡 **THE SABBiR Engineering Perspective:** Mathematical load sizing prevents inverter overload and premature battery failure, maximizing return on investment for domestic power systems.",
-    "engineeringTakeaway": "Mathematical load sizing prevents inverter overload and premature battery failure, maximizing return on investment for domestic power systems.",
-    "seoKeywords": [
-      "berc tariff calculation",
-      "home ips sizing bd",
-      "solar battery ah calculation",
-      "desco bill formula"
-    ],
-    "hashtags": [
-      "#CleanEnergy",
-      "#SolarPV",
-      "#PowerEngineering",
-      "#SmartGrid",
-      "#THESABBiR"
-    ],
-    "points": 750,
-    "publishedAt": "2026-11-15T10:00:00Z",
-    "isNew": true,
-    "addedAt": "2026-11-15",
-    "relatedToolSlug": "electricity-solar-calculator"
-  },
-  {
-    "id": "micro-saas-embeddable-widgets-ecosystem",
-    "slug": "micro-saas-embeddable-widgets-ecosystem",
-    "title": "Embeddable Micro-SaaS Iframe Architecture for Zero-Server Distribution",
-    "source": "THE SABBiR Product Architecture",
-    "sourceUrl": "https://sabbir.nav.bd/tools/embed-widget-studio",
-    "category": "Frontend & UX",
-    "summary": "Sandboxed responsive iframe widgets with automatic parent theme sync and bidirectional postMessage events empower third-party websites to embed Bangladeshi utilities in seconds.",
-    "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Lightweight chromeless widget routes render under 15KB with zero client-side hydration penalty.",
-      "Canonical attribution backlinks create organic SEO authority for the host domain.",
-      "Supports 8 high-utility Bangladesh widgets across currency, land units, education, and language conversion."
-    ],
-    "contentBody": "## Technical Overview\n\nDistributing utility applications as embeddable micro-widgets enables frictionless adoption across blogs, news portals, and local e-commerce stores. THE SABBiR OS Micro-Widget engine provides responsive iframes with automated color theme matching and fast loading times.\n\n### Companion Studio\n\nCustomize and copy widget embed snippets at [THE SABBiR Embeddable Micro-SaaS Studio](/tools/embed-widget-studio).\n\n> 💡 **THE SABBiR Engineering Perspective:** Micro-SaaS widgets serve as viral distribution vectors, turning every embedded website into a gateway for the broader platform ecosystem.",
-    "engineeringTakeaway": "Micro-SaaS widgets serve as viral distribution vectors, turning every embedded website into a gateway for the broader platform ecosystem.",
-    "seoKeywords": [
-      "embeddable micro saas",
-      "iframe widget architecture",
-      "zero server saas distribution",
-      "nextjs embed routes"
-    ],
-    "hashtags": [
-      "#MicroSaaS",
-      "#WebDev",
-      "#ProductEngineering",
-      "#GrowthHacking",
-      "#THESABBiR"
-    ],
-    "points": 890,
-    "publishedAt": "2026-11-15T11:00:00Z",
-    "isNew": true,
-    "addedAt": "2026-11-15",
-    "relatedToolSlug": "embed-widget-studio"
   }
 ]
