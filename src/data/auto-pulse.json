@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51080048",
+    "slug": "m4-max-on-linux-up-to-2-8-the-battery-life",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "source": "HackerNews",
+    "sourceUrl": "https://axxzywastaken.github.io/aurora-feed/",
+    "category": "Security & Linux",
+    "summary": "M4 Max on Linux: up to 2.8× the battery life: High-signal engineering release & technical discussion (277 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in Security & Linux workflows and modern developer stacks.",
+    "seoKeywords": [
+      "m4 max on linux up to 2 8 the battery life",
+      "security & linux",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#SecurityLinux",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 277,
+    "publishedAt": "2026-12-28T00:56:44.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 277).",
+      "Categorized under Security & Linux for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51074546",
+    "slug": "pulling-up-the-ladder-locking-down-the-future",
+    "title": "Pulling up the ladder, locking down the future",
+    "source": "HackerNews",
+    "sourceUrl": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "category": "DevOps & Containers",
+    "summary": "Pulling up the ladder, locking down the future: High-signal engineering release & technical discussion (1237 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "pulling up the ladder locking down the future",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1237,
+    "publishedAt": "2026-12-27T15:02:38.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1237).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51062875",
     "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11",
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -1160,74 +1220,5 @@
     ],
     "points": 590,
     "publishedAt": "2024-11-20T10:00:00Z"
-  },
-  {
-    "id": "bangla-nlp-bijoy-unicode-breakthrough",
-    "slug": "bangla-nlp-bijoy-unicode-breakthrough",
-    "title": "Open-Source Offline Bengali NLP and Bidirectional Font Standardization",
-    "source": "THE SABBiR OS Autonomous Engineering Labs",
-    "sourceUrl": "https://sabbir.nav.bd/tools/bangla-converter",
-    "category": "Open Source & AI",
-    "summary": "Full client-side deterministic ANSI SutonnyMJ to Unicode UTF-8 bidirectional conversion engine removes decades-old formatting barrier across official Bangladeshi paperwork.",
-    "coverImage": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "100% in-browser deterministic parsing eliminates font corruption in legacy Bengali documents.",
-      "Integrates 12 standard administrative application templates for civil service, university, and employment petitions.",
-      "Zero network transmission guarantees complete data privacy for legal and personal paperwork."
-    ],
-    "contentBody": "## Technical Overview\n\nLegacy Bijoy keyboard encoding (SutonnyMJ) has created file format friction across Bangladeshi public institutions for 30 years. THE SABBiR OS introduces a pure client-side bidirectional parser that seamlessly converts between legacy ANSI and standard UTF-8 Unicode with zero character loss.\n\n### Companion Studio\n\nAccess the full converter and ready-made official templates at [THE SABBiR Bijoy Unicode Studio](/tools/bangla-converter).\n\n> 💡 **THE SABBiR Engineering Perspective:** Standardizing Bengali digital documents on open Unicode principles ensures long-term searchability, accessibility, and machine readability.",
-    "engineeringTakeaway": "Standardizing Bengali digital documents on open Unicode principles ensures long-term searchability, accessibility, and machine readability.",
-    "seoKeywords": [
-      "bangla unicode nlp",
-      "bijoy to unicode offline",
-      "sutonny font converter",
-      "bangladesh open source"
-    ],
-    "hashtags": [
-      "#BanglaNLP",
-      "#OpenSource",
-      "#BengaliUnicode",
-      "#THESABBiR"
-    ],
-    "points": 780,
-    "publishedAt": "2026-11-15T08:00:00Z",
-    "isNew": true,
-    "addedAt": "2026-11-15",
-    "relatedToolSlug": "bangla-converter"
-  },
-  {
-    "id": "client-side-zero-cost-saas-crypto-vault",
-    "slug": "client-side-zero-cost-saas-crypto-vault",
-    "title": "WebCrypto AES-256-GCM and Local Password Security Without Cloud Servers",
-    "source": "THE SABBiR Security Core",
-    "sourceUrl": "https://sabbir.nav.bd/tools/password-vault-hash",
-    "category": "Security & Privacy",
-    "summary": "Zero-knowledge client-side encryption vault using PBKDF2 100,000 iterations and native WebCrypto API delivers military-grade secrecy with zero server database overhead.",
-    "coverImage": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "PBKDF2 with 100,000 rounds of SHA-256 ensures high resistance against offline GPU brute-force attacks.",
-      "Hardware-accelerated AES-GCM 256-bit encryption protects secret notes directly in the user's browser.",
-      "Eliminates server database storage and third-party data breach vectors completely."
-    ],
-    "contentBody": "## Technical Overview\n\nTraditional password managers store user credentials on centralized cloud databases, exposing users to systemic data leaks. THE SABBiR OS implements pure client-side WebCrypto AES-GCM-256 with PBKDF2 key derivation, ensuring that decryption keys never touch a network socket.\n\n### Companion Studio\n\nAudit password bit entropy and seal confidential notes securely at [THE SABBiR Crypto Vault Studio](/tools/password-vault-hash).\n\n> 💡 **THE SABBiR Engineering Perspective:** Security begins on the user device. Client-side cryptography delivers uncompromising privacy while reducing server infrastructure costs to absolute zero.",
-    "engineeringTakeaway": "Client-side cryptography delivers uncompromising privacy while reducing server infrastructure costs to absolute zero.",
-    "seoKeywords": [
-      "webcrypto aes-gcm",
-      "in browser vault",
-      "password entropy calculator",
-      "client side security"
-    ],
-    "hashtags": [
-      "#CyberSecurity",
-      "#Cryptography",
-      "#WebCrypto",
-      "#PrivacyFirst",
-      "#THESABBiR"
-    ],
-    "points": 820,
-    "publishedAt": "2026-11-15T09:00:00Z",
-    "isNew": true,
-    "addedAt": "2026-11-15",
-    "relatedToolSlug": "password-vault-hash"
   }
 ]
