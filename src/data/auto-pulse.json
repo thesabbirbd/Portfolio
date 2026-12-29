@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51098769",
+    "slug": "not-one-case-how-every-single-rogue-ai-incident-was-prompted-to-",
+    "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+    "source": "HackerNews",
+    "sourceUrl": "https://emeraldbook.org/news/dec-2526-2/",
+    "category": "AI & LLMs",
+    "summary": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue: High-signal engineering release & technical discussion (160 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "not one case how every single rogue ai incident was prompted to ",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 160,
+    "publishedAt": "2026-12-29T04:13:21.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 160).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51097445",
+    "slug": "removing-a-fraud-prevention-test-from-claude",
+    "title": "Removing a fraud prevention test from Claude",
+    "source": "HackerNews",
+    "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "category": "AI & LLMs",
+    "summary": "Removing a fraud prevention test from Claude: High-signal engineering release & technical discussion (283 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "removing a fraud prevention test from claude",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 283,
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 283).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51080048",
     "slug": "m4-max-on-linux-up-to-2-8-the-battery-life",
     "title": "M4 Max on Linux: up to 2.8× the battery life",
@@ -1157,68 +1217,5 @@
       "Enables silent failure detection for nightly database backup scripts—if the script fails to ping Kuma, a Telegram alert fires immediately."
     ],
     "contentBody": "## Technical Overview\n\nUptime Kuma now supports passive push monitoring heartbeats for background cron scripts and public branded status pages.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Enables silent failure detection for nightly database backup scripts—if the script fails to ping Kuma, a Telegram alert fires immediately."
-  },
-  {
-    "id": "playwright-trace-viewer",
-    "title": "Playwright Introduces Next-Gen Interactive Web Trace Viewer",
-    "source": "Playwright Team",
-    "sourceUrl": "https://playwright.dev/docs/trace-viewer",
-    "category": "Trending Open-Source",
-    "summary": "Playwright's Trace Viewer now records DOM snapshots, network waterfalls, console logs, and action timelines for headless CI runs.",
-    "engineeringTakeaway": "Debugs flaky end-to-end tests in minutes by inspecting exact visual DOM state at the exact millisecond of test assertion failures.",
-    "seoKeywords": [
-      "playwright trace viewer",
-      "headless browser e2e",
-      "browser automation"
-    ],
-    "hashtags": [
-      "#Playwright",
-      "#Testing",
-      "#Automation",
-      "#QualityAssurance",
-      "#THESABBiR"
-    ],
-    "points": 460,
-    "publishedAt": "2024-11-02T11:00:00Z",
-    "slug": "playwright-trace-viewer",
-    "coverImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Playwright's Trace Viewer now records DOM snapshots, network waterfalls, console logs, and action timelines for headless CI runs.",
-      "Official primary announcement verified from: Playwright Team.",
-      "Debugs flaky end-to-end tests in minutes by inspecting exact visual DOM state at the exact millisecond of test assertion failures."
-    ],
-    "contentBody": "## Technical Overview\n\nPlaywright's Trace Viewer now records DOM snapshots, network waterfalls, console logs, and action timelines for headless CI runs.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Debugs flaky end-to-end tests in minutes by inspecting exact visual DOM state at the exact millisecond of test assertion failures."
-  },
-  {
-    "id": "valkey-8-redis-alternative",
-    "slug": "valkey-8-redis-alternative",
-    "title": "Valkey 8 Releases Async I/O Threading with 3x Cache Throughput",
-    "source": "Linux Foundation / Valkey Project",
-    "sourceUrl": "https://valkey.io/blog/valkey-8-ga/",
-    "category": "Backend & Cloud",
-    "summary": "Valkey 8 introduces multi-threaded event processing, asynchronous memory reclaim, and cluster-wide slot migration enhancements while remaining 100% wire-compatible with Redis 7.2.",
-    "coverImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Multi-threaded event loops deliver up to 3x higher operations per second on modern multi-core NVMe hardware.",
-      "Full backward protocol compatibility ensures drop-in migration for existing Redis client libraries (ioredis, redis-py).",
-      "Zero licensing ambiguity: 100% open source under BSD-3-Clause backed by the Linux Foundation."
-    ],
-    "contentBody": "## Technical Overview\n\nValkey 8 represents the definitive open-source future of in-memory datastores. By decoupling socket read/write operations into asynchronous worker threads, single-node throughput scales linearly across modern high-core processors without requiring complex cluster proxy sharding.\n\n### Production Architecture Impact\n\nFor microservices handling heavy read-through caching and pub/sub message brokering, Valkey 8 cuts p99 tail latency from 8ms down to sub-millisecond profiles under 100,000+ concurrent requests.\n\n### Migration Steps\n\n- Replace Docker images from `redis:7-alpine` to `valkey/valkey:8-alpine`.\n- Retain all existing connection strings, authentication passwords, and persistent volume mounts.\n- Benchmark socket connection utilization using `redis-benchmark`.\n\n> 💡 **THE SABBiR Engineering Perspective:** A vital victory for open-source infrastructure. Migrating SaaS caching tiers from proprietary forks to Valkey guarantees zero license lock-in with immense multi-threaded throughput gains.",
-    "engineeringTakeaway": "A vital victory for open-source infrastructure. Migrating SaaS caching tiers from proprietary forks to Valkey guarantees zero license lock-in with immense multi-threaded throughput gains.",
-    "seoKeywords": [
-      "valkey 8 release",
-      "redis open source alternative",
-      "in memory cache architecture",
-      "linux foundation valkey"
-    ],
-    "hashtags": [
-      "#Valkey",
-      "#Redis",
-      "#OpenSource",
-      "#HighPerformance",
-      "#THESABBiR"
-    ],
-    "points": 590,
-    "publishedAt": "2024-11-20T10:00:00Z"
   }
 ]
