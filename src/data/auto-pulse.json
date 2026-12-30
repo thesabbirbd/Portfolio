@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51109070",
+    "slug": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-password",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "source": "HackerNews",
+    "sourceUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "category": "DevOps & Containers",
+    "summary": "A 26-year-old glibc bug that gives you root without a password: High-signal engineering release & technical discussion (893 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "a 26 year old glibc bug that gives you root without a password",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 893,
+    "publishedAt": "2026-12-29T20:01:30.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 893).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51104011",
+    "slug": "unauthorized-exfiltration-from-a-testing-environment",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "source": "HackerNews",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "category": "Security & Linux",
+    "summary": "Unauthorized exfiltration from a testing environment: High-signal engineering release & technical discussion (1590 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in Security & Linux workflows and modern developer stacks.",
+    "seoKeywords": [
+      "unauthorized exfiltration from a testing environment",
+      "security & linux",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#SecurityLinux",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1590,
+    "publishedAt": "2026-12-29T14:16:35.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1590).",
+      "Categorized under Security & Linux for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51098769",
     "slug": "not-one-case-how-every-single-rogue-ai-incident-was-prompted-to-",
     "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
@@ -1155,67 +1215,5 @@
       "Replaces $200/mo PaaS bills with a single $10/mo Hetzner or Contabo VPS running your complete Docker SaaS stack."
     ],
     "contentBody": "## Technical Overview\n\nCoolify provides automatic SSL certificates, Traefik routing, Git webhooks, and zero-downtime container deployments on private VPS servers.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Replaces $200/mo PaaS bills with a single $10/mo Hetzner or Contabo VPS running your complete Docker SaaS stack."
-  },
-  {
-    "id": "fastapi-0115-pydantic-v2",
-    "title": "FastAPI 0.115 Full Pydantic v2 Migration Completes",
-    "source": "FastAPI Release Notes",
-    "sourceUrl": "https://fastapi.tiangolo.com/release-notes/",
-    "category": "Backend & Cloud",
-    "summary": "FastAPI achieves up to 5x faster JSON schema serialization by compiling validation rules to native Rust via Pydantic Core.",
-    "engineeringTakeaway": "Significantly drops CPU latency on heavy inventory batch endpoints returning 5,000+ items to POS clients.",
-    "seoKeywords": [
-      "fastapi pydantic v2",
-      "python api serialization",
-      "fastapi high performance"
-    ],
-    "hashtags": [
-      "#FastAPI",
-      "#Python",
-      "#Backend",
-      "#Rust",
-      "#THESABBiR"
-    ],
-    "points": 560,
-    "publishedAt": "2024-10-12T14:30:00Z",
-    "slug": "fastapi-0115-pydantic-v2",
-    "coverImage": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "FastAPI achieves up to 5x faster JSON schema serialization by compiling validation rules to native Rust via Pydantic Core.",
-      "Official primary announcement verified from: FastAPI Release Notes.",
-      "Significantly drops CPU latency on heavy inventory batch endpoints returning 5,000+ items to POS clients."
-    ],
-    "contentBody": "## Technical Overview\n\nFastAPI achieves up to 5x faster JSON schema serialization by compiling validation rules to native Rust via Pydantic Core.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Significantly drops CPU latency on heavy inventory batch endpoints returning 5,000+ items to POS clients."
-  },
-  {
-    "id": "uptime-kuma-status-pages",
-    "title": "Uptime Kuma Adds Incident Badges and Push Heartbeats",
-    "source": "Uptime Kuma Releases",
-    "sourceUrl": "https://github.com/louislam/uptime-kuma",
-    "category": "DevOps & Containers",
-    "summary": "Uptime Kuma now supports passive push monitoring heartbeats for background cron scripts and public branded status pages.",
-    "engineeringTakeaway": "Enables silent failure detection for nightly database backup scripts—if the script fails to ping Kuma, a Telegram alert fires immediately.",
-    "seoKeywords": [
-      "uptime kuma push monitor",
-      "self hosted status page",
-      "cron watchdog"
-    ],
-    "hashtags": [
-      "#UptimeKuma",
-      "#Monitoring",
-      "#SRE",
-      "#DevOps",
-      "#THESABBiR"
-    ],
-    "points": 340,
-    "publishedAt": "2024-09-22T08:00:00Z",
-    "slug": "uptime-kuma-status-pages",
-    "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Uptime Kuma now supports passive push monitoring heartbeats for background cron scripts and public branded status pages.",
-      "Official primary announcement verified from: Uptime Kuma Releases.",
-      "Enables silent failure detection for nightly database backup scripts—if the script fails to ping Kuma, a Telegram alert fires immediately."
-    ],
-    "contentBody": "## Technical Overview\n\nUptime Kuma now supports passive push monitoring heartbeats for background cron scripts and public branded status pages.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Enables silent failure detection for nightly database backup scripts—if the script fails to ping Kuma, a Telegram alert fires immediately."
   }
 ]
