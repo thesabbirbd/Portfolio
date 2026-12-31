@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51125724",
+    "slug": "nist-cryptographic-algorithm-transitions",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "source": "HackerNews",
+    "sourceUrl": "https://csrc.nist.gov/projects/crypto-transitions",
+    "category": "Trending Open-Source",
+    "summary": "NIST – Cryptographic Algorithm Transitions: High-signal engineering release & technical discussion (437 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in Trending Open-Source workflows and modern developer stacks.",
+    "seoKeywords": [
+      "nist cryptographic algorithm transitions",
+      "trending open-source",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#TrendingOpenSource",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 437,
+    "publishedAt": "2026-12-30T22:47:32.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 437).",
+      "Categorized under Trending Open-Source for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51120999",
+    "slug": "ladybird-is-now-available-for-windows",
+    "title": "Ladybird is now available for Windows",
+    "source": "HackerNews",
+    "sourceUrl": "https://ladybird.org/posts/windows-alpha/",
+    "category": "AI & LLMs",
+    "summary": "Ladybird is now available for Windows: High-signal engineering release & technical discussion (1019 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "ladybird is now available for windows",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 1019,
+    "publishedAt": "2026-12-30T16:50:14.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 1019).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51109070",
     "slug": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-password",
     "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -1153,67 +1213,5 @@
       "Essential for connecting branch POS retail terminals and remote homelabs to central PostgreSQL clusters over public ISPs."
     ],
     "contentBody": "## Technical Overview\n\nBenchmarking ChaCha20-Poly1305 kernel crypto against user-space IPSec and OpenVPN shows 4x higher packet bandwidth and 60% lower ping latency.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Essential for connecting branch POS retail terminals and remote homelabs to central PostgreSQL clusters over public ISPs."
-  },
-  {
-    "id": "drizzle-orm-relations-v038",
-    "title": "Drizzle ORM Releases Relational Query Operator Overhauls",
-    "source": "Drizzle Team Blog",
-    "sourceUrl": "https://orm.drizzle.team/docs/rqb",
-    "category": "Backend & Cloud",
-    "summary": "Drizzle introduces optimized lateral join generation and compile-time type-checked nested relations for SQL backends.",
-    "engineeringTakeaway": "Combines the convenience of an ORM with raw SQL speed, eliminating N+1 query surprises before deployment.",
-    "seoKeywords": [
-      "drizzle orm relations",
-      "type safe sql",
-      "nextjs postgres drizzle"
-    ],
-    "hashtags": [
-      "#DrizzleORM",
-      "#PostgreSQL",
-      "#TypeScript",
-      "#Database",
-      "#THESABBiR"
-    ],
-    "points": 430,
-    "publishedAt": "2024-10-30T16:00:00Z",
-    "slug": "drizzle-orm-relations-v038",
-    "coverImage": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Drizzle introduces optimized lateral join generation and compile-time type-checked nested relations for SQL backends.",
-      "Official primary announcement verified from: Drizzle Team Blog.",
-      "Combines the convenience of an ORM with raw SQL speed, eliminating N+1 query surprises before deployment."
-    ],
-    "contentBody": "## Technical Overview\n\nDrizzle introduces optimized lateral join generation and compile-time type-checked nested relations for SQL backends.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Combines the convenience of an ORM with raw SQL speed, eliminating N+1 query surprises before deployment."
-  },
-  {
-    "id": "coolify-selfhosted-paas",
-    "title": "Coolify v4 Bridges Self-Hosted PaaS to AWS ECS Simplicity",
-    "source": "Coolify.io Releases",
-    "sourceUrl": "https://coolify.io",
-    "category": "Trending Open-Source",
-    "summary": "Coolify provides automatic SSL certificates, Traefik routing, Git webhooks, and zero-downtime container deployments on private VPS servers.",
-    "engineeringTakeaway": "Replaces $200/mo PaaS bills with a single $10/mo Hetzner or Contabo VPS running your complete Docker SaaS stack.",
-    "seoKeywords": [
-      "coolify self hosted",
-      "open source heroku vercel",
-      "vps paas docker"
-    ],
-    "hashtags": [
-      "#Coolify",
-      "#SelfHosted",
-      "#DevOps",
-      "#Cloud",
-      "#THESABBiR"
-    ],
-    "points": 710,
-    "publishedAt": "2024-11-05T12:00:00Z",
-    "slug": "coolify-selfhosted-paas",
-    "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Coolify provides automatic SSL certificates, Traefik routing, Git webhooks, and zero-downtime container deployments on private VPS servers.",
-      "Official primary announcement verified from: Coolify.io Releases.",
-      "Replaces $200/mo PaaS bills with a single $10/mo Hetzner or Contabo VPS running your complete Docker SaaS stack."
-    ],
-    "contentBody": "## Technical Overview\n\nCoolify provides automatic SSL certificates, Traefik routing, Git webhooks, and zero-downtime container deployments on private VPS servers.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Replaces $200/mo PaaS bills with a single $10/mo Hetzner or Contabo VPS running your complete Docker SaaS stack."
   }
 ]
