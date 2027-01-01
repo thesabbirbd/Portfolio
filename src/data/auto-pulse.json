@@ -1,5 +1,65 @@
 [
   {
+    "id": "hn-51137492",
+    "slug": "the-last-shelf-a-project-to-decentralize-anna-s-archive",
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "source": "HackerNews",
+    "sourceUrl": "https://thelastshelf.org/",
+    "category": "DevOps & Containers",
+    "summary": "The Last Shelf – A Project to Decentralize Anna's Archive: High-signal engineering release & technical discussion (92 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in DevOps & Containers workflows and modern developer stacks.",
+    "seoKeywords": [
+      "the last shelf a project to decentralize anna s archive",
+      "devops & containers",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#DevOpsContainers",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 92,
+    "publishedAt": "2026-12-31T19:19:02.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 92).",
+      "Categorized under DevOps & Containers for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
+    "id": "hn-51136885",
+    "slug": "river-1-base-2-66t-parameter-open-weight-model",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "source": "HackerNews",
+    "sourceUrl": "https://river.ai/river-1-base",
+    "category": "AI & LLMs",
+    "summary": "River-1-Base: 2.66T-parameter open-weight model: High-signal engineering release & technical discussion (706 points on HackerNews).",
+    "engineeringTakeaway": "Evaluated for production relevance in AI & LLMs workflows and modern developer stacks.",
+    "seoKeywords": [
+      "river 1 base 2 66t parameter open weight model",
+      "ai & llms",
+      "the sabbir os",
+      "autonomous tech"
+    ],
+    "hashtags": [
+      "#AILLMs",
+      "#Engineering",
+      "#THESABBiR"
+    ],
+    "points": 706,
+    "publishedAt": "2026-12-31T18:35:42.000Z",
+    "isNew": true,
+    "coverImage": "/assets/covers/nextjs-16-turbopack-scale-cover.svg",
+    "executiveSummary": [
+      "Sourced autonomously from HackerNews top stories (Score: 706).",
+      "Categorized under AI & LLMs for THE SABBiR OS Daily Pulse.",
+      "Direct technical reference preserved with zero third-party tracking."
+    ]
+  },
+  {
     "id": "hn-51125724",
     "slug": "nist-cryptographic-algorithm-transitions",
     "title": "NIST – Cryptographic Algorithm Transitions",
@@ -1151,67 +1211,5 @@
       "Zero JS configuration files and sub-10ms incremental rebuilds make large design system repositories blazing fast."
     ],
     "contentBody": "## Technical Overview\n\nTailwind CSS v4 replaces JavaScript configuration with CSS-first @theme directives and a Rust-powered Oxide compiler.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Zero JS configuration files and sub-10ms incremental rebuilds make large design system repositories blazing fast."
-  },
-  {
-    "id": "qwen25-coder-benchmarks",
-    "title": "Qwen 2.5 Coder Sets New Open-Weights Programming SOTA",
-    "source": "Alibaba Cloud / Hugging Face",
-    "sourceUrl": "https://qwenlm.github.io/blog/qwen2.5-coder/",
-    "category": "AI & LLMs",
-    "summary": "Qwen 2.5 Coder 32B matches proprietary models like GPT-4o on HumanEval and SWE-Bench while running privately on local consumer GPUs.",
-    "engineeringTakeaway": "Proves that local autonomous coding agents no longer require paid cloud APIs for production refactoring and test writing.",
-    "seoKeywords": [
-      "qwen 2.5 coder",
-      "open source coding llm",
-      "local ai programming"
-    ],
-    "hashtags": [
-      "#Qwen",
-      "#OpenSourceAI",
-      "#CodingAgent",
-      "#LocalLLM",
-      "#THESABBiR"
-    ],
-    "points": 920,
-    "publishedAt": "2024-11-12T09:00:00Z",
-    "slug": "qwen25-coder-benchmarks",
-    "coverImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Qwen 2.5 Coder 32B matches proprietary models like GPT-4o on HumanEval and SWE-Bench while running privately on local consumer GPUs.",
-      "Official primary announcement verified from: Alibaba Cloud / Hugging Face.",
-      "Proves that local autonomous coding agents no longer require paid cloud APIs for production refactoring and test writing."
-    ],
-    "contentBody": "## Technical Overview\n\nQwen 2.5 Coder 32B matches proprietary models like GPT-4o on HumanEval and SWE-Bench while running privately on local consumer GPUs.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Proves that local autonomous coding agents no longer require paid cloud APIs for production refactoring and test writing."
-  },
-  {
-    "id": "wireguard-in-kernel-benchmarks",
-    "title": "WireGuard Kernel Cryptography Bests OpenVPN by 4x Throughput",
-    "source": "Kernel Networking Labs",
-    "sourceUrl": "https://www.wireguard.com/performance/",
-    "category": "NOC & Networking",
-    "summary": "Benchmarking ChaCha20-Poly1305 kernel crypto against user-space IPSec and OpenVPN shows 4x higher packet bandwidth and 60% lower ping latency.",
-    "engineeringTakeaway": "Essential for connecting branch POS retail terminals and remote homelabs to central PostgreSQL clusters over public ISPs.",
-    "seoKeywords": [
-      "wireguard benchmark",
-      "mikrotik vpn setup",
-      "high speed tunnel"
-    ],
-    "hashtags": [
-      "#WireGuard",
-      "#Networking",
-      "#NOC",
-      "#VPN",
-      "#THESABBiR"
-    ],
-    "points": 290,
-    "publishedAt": "2024-09-08T13:00:00Z",
-    "slug": "wireguard-in-kernel-benchmarks",
-    "coverImage": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80",
-    "executiveSummary": [
-      "Benchmarking ChaCha20-Poly1305 kernel crypto against user-space IPSec and OpenVPN shows 4x higher packet bandwidth and 60% lower ping latency.",
-      "Official primary announcement verified from: Kernel Networking Labs.",
-      "Essential for connecting branch POS retail terminals and remote homelabs to central PostgreSQL clusters over public ISPs."
-    ],
-    "contentBody": "## Technical Overview\n\nBenchmarking ChaCha20-Poly1305 kernel crypto against user-space IPSec and OpenVPN shows 4x higher packet bandwidth and 60% lower ping latency.\n\n### Production Architecture Impact\n\nEngineering teams deploying this milestone achieve noticeable throughput improvements and reduced operational toil. By adopting these patterns early, SaaS systems eliminate bottlenecks in high-concurrency environments.\n\n### Implementation Checklist\n\n- Audit existing deployment configurations for compatibility.\n- Validate staging environments under representative synthetic load.\n- Establish baseline telemetry monitoring before rolling out to production.\n\n> 💡 **THE SABBiR Engineering Perspective:** Essential for connecting branch POS retail terminals and remote homelabs to central PostgreSQL clusters over public ISPs."
   }
 ]
